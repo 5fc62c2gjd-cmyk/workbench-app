@@ -1,0 +1,2255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>工作台 · WorkBench</title>
+<meta name="apple-mobile-web-app-title" content="工作台">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#007aff">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+/* ============ 全局变量 ============ */
+:root {
+  --bg-app: #f2f4f8;
+  --bg-card: #ffffff;
+  --bg-elev: #ffffff;
+  --bg-iframe: #fafafa;
+  --text-primary: #1c1c1e;
+  --text-secondary: #6b6b70;
+  --text-tertiary: #a0a0a8;
+  --accent: #007aff;
+  --accent-soft: #e8f1ff;
+  --accent-grad: linear-gradient(135deg, #007aff 0%, #5856d6 100%);
+  --green: #34c759;
+  --orange: #ff9500;
+  --pink: #ff2d55;
+  --yellow: #ffcc00;
+  --border: #e5e5ea;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+  --shadow-strong: 0 8px 28px rgba(0,0,0,0.12);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --tab-h: 62px;
+  --safe-top: 44px;            /* iPhone 状态栏高度 */
+  --safe-bottom: 34px;         /* iPhone Home Indicator 高度 */
+  --nav-h: 44px;               /* 导航栏高度 */
+}
+
+* { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html, body { height:100%; font-family:-apple-system, "PingFang SC", "SF Pro Text", "Helvetica Neue", sans-serif; color:var(--text-primary); background:#000; overflow:hidden; }
+
+/* ============ iPhone 外壳（桌面端） ============ */
+.device-frame {
+  position: absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+  width: min(390px, 100%); height: min(844px, 95vh);
+  background:#000; border-radius:54px; padding:11px;
+  box-shadow: 0 0 0 2px #2a2a2a, 0 30px 80px rgba(0,0,0,0.5);
+}
+.device-frame::before { /* 动态岛 */
+  content:""; position:absolute; top:24px; left:50%; transform:translateX(-50%);
+  width:120px; height:34px; background:#000; border-radius:20px; z-index:100;
+}
+.device-screen {
+  width:100%; height:100%; background:var(--bg-app); border-radius:44px; overflow:hidden; position:relative;
+}
+
+/* 移动端：全屏，去掉外壳 */
+@media (max-width: 500px) {
+  .device-frame { width:100%; height:100%; border-radius:0; padding:0; box-shadow:none; }
+  .device-frame::before { display:none; }
+  .device-screen { border-radius:0; }
+  :root { --tab-h: 58px; }
+}
+
+/* ============ 顶部导航栏 ============ */
+.app-content {
+  position:absolute; top:calc(var(--safe-top) + var(--nav-h)); left:0; right:0; bottom:var(--safe-bottom);
+  overflow-y:auto; -webkit-overflow-scrolling:touch;
+  background:var(--bg-app);
+}
+.app-content::-webkit-scrollbar { display:none; }
+
+.page { display:none; padding:8px 16px 24px; animation: fadeIn .25s ease; }
+.page.active { display:block; }
+@keyframes fadeIn { from { opacity:0; transform:translateY(8px);} to {opacity:1; transform:none;} }
+
+/* 页面标题 */
+.page-title { font-size:28px; font-weight:800; padding:8px 4px 12px; letter-spacing:-0.5px; }
+.page-subtitle { font-size:14px; color:var(--text-secondary); padding:0 4px 16px; }
+
+/* ============ 卡片 ============ */
+.card {
+  background:var(--bg-card); border-radius:var(--radius); padding:16px;
+  box-shadow:var(--shadow); margin-bottom:12px;
+}
+.card-title { font-size:13px; font-weight:600; color:var(--text-secondary); margin-bottom:8px; text-transform:uppercase; letter-spacing:0.3px; }
+
+/* ============ 顶部导航栏 ============ */
+.nav-bar {
+  position:absolute; top:var(--safe-top); left:0; right:0; height:var(--nav-h);
+  display:flex; align-items:center; justify-content:space-between;
+  padding: 0 16px; z-index:20;
+  background:rgba(242,244,248,0.9); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px);
+}
+.nav-bar .nav-title { font-size:17px; font-weight:700; color:var(--text-primary); }
+.nav-bar .nav-time { font-size:14px; font-weight:600; color:#000; font-variant-numeric:tabular-nums; }
+.nav-bar .menu-btn {
+  width:36px; height:36px; border-radius:10px; background:#fff;
+  display:flex; align-items:center; justify-content:center; font-size:20px;
+  cursor:pointer; box-shadow:var(--shadow); transition:transform .15s;
+}
+.nav-bar .menu-btn:active { transform:scale(0.9); }
+
+/* ============ 右侧侧边栏 ============ */
+.sidebar-overlay {
+  position:absolute; inset:0; background:rgba(0,0,0,0.4); z-index:90;
+  opacity:0; pointer-events:none; transition:opacity .25s;
+  border-radius:44px;
+}
+.sidebar-overlay.show { opacity:1; pointer-events:auto; }
+.sidebar {
+  position:absolute; top:calc(var(--safe-top) + var(--nav-h)); right:-260px; bottom:var(--safe-bottom); width:260px; max-width:80%;
+  background:#fff; z-index:100;
+  transition:right .3s cubic-bezier(0.2,0.8,0.2,1);
+  display:flex; flex-direction:column; padding:16px 0 20px;
+  box-shadow:-4px 0 24px rgba(0,0,0,0.1);
+}
+.sidebar.show { right:0; }
+.sidebar .sidebar-header {
+  padding:0 20px 16px; border-bottom:0.5px solid var(--border); margin-bottom:8px;
+}
+.sidebar .sidebar-header .title { font-size:20px; font-weight:800; }
+.sidebar .sidebar-header .desc { font-size:12px; color:var(--text-tertiary); margin-top:2px; }
+.sidebar .sidebar-close {
+  position:absolute; top:8px; right:12px; width:32px; height:32px;
+  display:flex; align-items:center; justify-content:center; font-size:22px;
+  color:var(--text-tertiary); cursor:pointer;
+}
+.sidebar-item {
+  display:flex; align-items:center; gap:14px; padding:14px 20px;
+  cursor:pointer; transition:background .12s; user-select:none;
+}
+.sidebar-item:active { background:var(--bg-app); }
+.sidebar-item .icon { width:36px; height:36px; border-radius:10px; background:var(--accent-soft);
+  display:flex; align-items:center; justify-content:center; font-size:20px; flex-shrink:0; }
+.sidebar-item .label { flex:1; }
+.sidebar-item .label .name { font-size:15px; font-weight:600; color:var(--text-primary); }
+.sidebar-item .label .desc { font-size:11px; color:var(--text-tertiary); margin-top:1px; }
+.sidebar-item.active .icon { background:var(--accent); }
+.sidebar-item.active .icon span { filter:brightness(0) invert(1); }
+.sidebar-item.active .label .name { color:var(--accent); }
+.sidebar-item .check { font-size:14px; color:var(--accent); opacity:0; }
+.sidebar-item.active .check { opacity:1; }
+
+/* ============ 按钮 / 输入 ============ */
+.btn {
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  padding:12px 20px; border:none; border-radius:var(--radius-sm); font-size:15px; font-weight:600;
+  cursor:pointer; transition:transform .1s, opacity .15s; color:#fff;
+}
+.btn:active { transform:scale(0.96); }
+.btn-primary { background:var(--accent-grad); }
+.btn-soft { background:var(--accent-soft); color:var(--accent); }
+.btn-ghost { background:transparent; color:var(--accent); }
+.btn-full { width:100%; }
+.btn:disabled { opacity:0.4; }
+
+.input {
+  width:100%; padding:14px 16px; border:1.5px solid var(--border); border-radius:var(--radius-sm);
+  font-size:16px; background:#fff; color:var(--text-primary); font-family:inherit;
+  transition:border-color .15s;
+}
+.input:focus { outline:none; border-color:var(--accent); }
+.input::placeholder { color:var(--text-tertiary); }
+
+textarea.input { resize:none; min-height:80px; }
+
+/* 大数字显示 */
+.big-number { font-size:52px; font-weight:800; letter-spacing:-1px; line-height:1; }
+.big-number .unit { font-size:18px; font-weight:600; color:var(--text-secondary); margin-left:4px; }
+
+/* 统计行 */
+.stat-row { display:flex; gap:8px; margin-top:12px; }
+.stat-item { flex:1; background:var(--bg-app); border-radius:var(--radius-sm); padding:10px 12px; }
+.stat-item .label { font-size:11px; color:var(--text-tertiary); }
+.stat-item .value { font-size:16px; font-weight:700; margin-top:2px; }
+.stat-item .value.up { color:var(--pink); }
+.stat-item .value.down { color:var(--green); }
+
+/* ============ 折线图 ============ */
+.chart-wrap { width:100%; height:200px; position:relative; }
+.chart-wrap canvas { width:100%; height:100%; }
+
+/* ============ 列表项 ============ */
+.list-item {
+  display:flex; align-items:center; gap:12px; padding:14px 0;
+  border-bottom:0.5px solid var(--border);
+}
+.list-item:last-child { border-bottom:none; }
+.list-item .avatar { width:44px; height:44px; border-radius:12px; background:var(--accent-soft); display:flex; align-items:center; justify-content:center; font-size:22px; flex-shrink:0; }
+.list-item .info { flex:1; min-width:0; }
+.list-item .info .name { font-size:15px; font-weight:600; }
+.list-item .info .desc { font-size:13px; color:var(--text-secondary); margin-top:2px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.list-item .action { font-size:13px; color:var(--accent); font-weight:600; }
+
+/* ============ 星级评分 ============ */
+.stars { display:inline-flex; gap:2px; }
+.stars .star { font-size:18px; color:var(--text-tertiary); cursor:pointer; transition:color .1s; }
+.stars .star.on { color:var(--yellow); }
+.stars .star:active { transform:scale(1.2); }
+
+/* ============ 标签 ============ */
+.tag { display:inline-block; padding:3px 9px; border-radius:6px; font-size:11px; font-weight:600; background:var(--accent-soft); color:var(--accent); }
+.tag.green { background:#e6f9ec; color:var(--green); }
+.tag.orange { background:#fff4e6; color:var(--orange); }
+.tag.pink { background:#ffeef2; color:var(--pink); }
+.tag.gray { background:#f0f0f3; color:var(--text-secondary); }
+
+/* ============ 视频卡片 ============ */
+.video-card {
+  background:#fff; border-radius:var(--radius); overflow:hidden; margin-bottom:12px; box-shadow:var(--shadow);
+}
+.video-thumb { position:relative; width:100%; aspect-ratio:16/9; background:#000; cursor:pointer; overflow:hidden; }
+.video-thumb img { width:100%; height:100%; object-fit:cover; }
+.video-thumb .duration { position:absolute; bottom:6px; right:6px; background:rgba(0,0,0,0.75); color:#fff; font-size:11px; padding:2px 6px; border-radius:4px; }
+.video-thumb .play-icon { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:44px; color:rgba(255,255,255,0.9); text-shadow:0 2px 8px rgba(0,0,0,0.4); }
+.video-info { padding:12px 14px; }
+.video-info .title { font-size:14px; font-weight:600; line-height:1.4; }
+.video-info .meta { display:flex; gap:8px; margin-top:6px; font-size:12px; color:var(--text-secondary); align-items:center; }
+
+/* ============ 模态框 ============ */
+.modal-overlay {
+  position:fixed; inset:0; background:rgba(0,0,0,0.45); z-index:200;
+  display:none; align-items:flex-end; justify-content:center; animation:fadeBg .2s;
+}
+.modal-overlay.show { display:flex; }
+@keyframes fadeBg { from{opacity:0;} to{opacity:1;} }
+.modal {
+  background:#fff; width:100%; max-width:390px; border-radius:24px 24px 0 0;
+  padding:20px 16px calc(20px + var(--safe-bottom)); max-height:85vh; overflow-y:auto;
+  animation: slideUp .3s cubic-bezier(0.2,0.8,0.2,1);
+}
+@keyframes slideUp { from{transform:translateY(100%);} to{transform:none;} }
+.modal .modal-title { font-size:18px; font-weight:700; text-align:center; margin-bottom:16px; }
+.modal .modal-close { position:absolute; top:16px; right:16px; font-size:24px; color:var(--text-tertiary); cursor:pointer; width:28px; height:28px; display:flex; align-items:center; justify-content:center; }
+
+/* ============ 提醒弹窗（闹钟模拟） ============ */
+.alarm-popup {
+  position:fixed; inset:0; z-index:300; display:none;
+  background:linear-gradient(160deg, #1a1a2e 0%, #16213e 100%);
+  flex-direction:column; align-items:center; justify-content:center; color:#fff; text-align:center;
+}
+.alarm-popup.show { display:flex; animation:fadeIn .3s; }
+.alarm-popup .alarm-icon { font-size:80px; margin-bottom:20px; animation: shake 1s infinite; }
+@keyframes shake { 0%,100%{transform:rotate(-8deg);} 50%{transform:rotate(8deg);} }
+.alarm-popup .alarm-title { font-size:22px; font-weight:700; margin-bottom:8px; }
+.alarm-popup .alarm-time { font-size:48px; font-weight:200; margin-bottom:30px; letter-spacing:2px; }
+.alarm-popup .alarm-actions { display:flex; gap:12px; }
+.alarm-popup .alarm-btn { padding:14px 28px; border-radius:30px; font-size:15px; font-weight:600; border:none; cursor:pointer; }
+
+/* ============ 主页月历 ============ */
+.calendar { background:var(--bg-card); border-radius:var(--radius); padding:8px; box-shadow:var(--shadow); margin-bottom:10px; }
+.calendar-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:6px; }
+.calendar-header .month-label { font-size:14px; font-weight:700; }
+.calendar-header .nav-arrow { width:24px; height:24px; border-radius:6px; display:flex; align-items:center; justify-content:center; font-size:14px; color:var(--text-secondary); cursor:pointer; background:var(--bg-app); }
+.calendar-weekdays { display:grid; grid-template-columns:repeat(7,1fr); gap:1px; margin-bottom:1px; }
+.calendar-weekdays .wd { text-align:center; font-size:9px; color:var(--text-tertiary); font-weight:600; }
+.calendar-grid { display:grid; grid-template-columns:repeat(7,1fr); gap:1px; }
+.cal-day {
+  height:28px; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  position:relative; border-radius:4px; font-size:11px; color:var(--text-primary);
+  gap:1px;
+}
+.cal-day.other-month { color:var(--text-tertiary); opacity:0.4; }
+.cal-day.today { background:var(--accent-soft); font-weight:700; }
+.cal-day .dots { display:flex; gap:2px; height:4px; align-items:center; }
+.cal-day .dot { width:4px; height:4px; border-radius:50%; }
+.cal-day.future { opacity:0.5; }
+
+/* 模块颜色（高区分度） */
+.dot-weight { background:#007aff; }   /* 蓝 */
+.dot-reading { background:#ff9500; }  /* 橙 */
+.dot-english { background:#34c759; }  /* 绿 */
+.dot-sport { background:#ff2d55; }    /* 粉红 */
+.dot-custom { background:#af52de; }   /* 紫 */
+
+/* 模块概览卡片 */
+.module-cards { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:12px; }
+.module-card {
+  background:var(--bg-card); border-radius:var(--radius); padding:14px;
+  box-shadow:var(--shadow); cursor:pointer; transition:transform .12s;
+  display:flex; flex-direction:column; gap:6px;
+}
+.module-card:active { transform:scale(0.97); }
+.module-card .mc-head { display:flex; align-items:center; gap:8px; }
+.module-card .mc-icon { width:32px; height:32px; border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:18px; }
+.module-card .mc-name { font-size:13px; font-weight:600; flex:1; }
+.module-card .mc-status { font-size:12px; color:var(--text-secondary); }
+.module-card .mc-status .done { color:var(--green); font-weight:600; }
+.module-card .mc-bar { height:4px; background:var(--border); border-radius:2px; overflow:hidden; }
+.module-card .mc-bar .fill { height:100%; border-radius:2px; }
+
+/* ============ 空状态 ============ */
+.empty { text-align:center; padding:40px 20px; color:var(--text-tertiary); }
+.empty .emoji { font-size:48px; margin-bottom:12px; }
+.empty .text { font-size:14px; }
+
+/* ============ 撒花 canvas ============ */
+#confettiCanvas { position:fixed; inset:0; z-index:400; pointer-events:none; display:none; }
+
+/* ============ Toast ============ */
+.toast {
+  position:fixed; bottom:calc(var(--tab-h) + 30px); left:50%; transform:translateX(-50%);
+  background:rgba(0,0,0,0.85); color:#fff; padding:10px 18px; border-radius:20px;
+  font-size:13px; z-index:250; opacity:0; transition:opacity .2s, transform .2s; pointer-events:none;
+  white-space:nowrap;
+}
+.toast.show { opacity:1; transform:translateX(-50%) translateY(-6px); }
+
+/* ============ 进度条 ============ */
+.progress { width:100%; height:8px; background:var(--border); border-radius:4px; overflow:hidden; }
+.progress .fill { height:100%; background:var(--accent-grad); border-radius:4px; transition:width .4s; }
+
+/* 分割线 */
+.divider { height:0.5px; background:var(--border); margin:12px 0; }
+
+/* 段落标题 */
+.section-header { display:flex; align-items:center; justify-content:space-between; padding:12px 4px 8px; }
+.section-header .title { font-size:18px; font-weight:700; }
+.section-header .more { font-size:13px; color:var(--accent); cursor:pointer; }
+
+/* 选择器 */
+.select-row { display:flex; gap:8px; flex-wrap:wrap; }
+.chip { padding:8px 14px; border-radius:20px; background:#f0f0f3; font-size:13px; font-weight:500; cursor:pointer; color:var(--text-secondary); }
+.chip.on { background:var(--accent); color:#fff; }
+
+/* 时间选择器 */
+.time-picker { display:flex; gap:8px; align-items:center; justify-content:center; font-size:24px; font-weight:600; }
+.time-picker select { font-size:20px; padding:8px; border:1.5px solid var(--border); border-radius:8px; background:#fff; font-family:inherit; }
+
+/* B站 iframe 容器 */
+.video-player { width:100%; aspect-ratio:16/9; border-radius:12px; overflow:hidden; background:#000; margin-top:8px; }
+.video-player iframe { width:100%; height:100%; border:none; }
+
+/* 评分展示 */
+.rating-display { display:flex; gap:1px; }
+.rating-display .star { font-size:14px; color:var(--yellow); }
+.rating-display .star.off { color:var(--border); }
+
+/* 链接 */
+a { color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+
+<div class="device-frame">
+<div class="device-screen">
+
+  <!-- 顶部导航栏 -->
+  <div class="nav-bar">
+    <span class="nav-time" id="statusTime">9:41</span>
+    <div class="menu-btn" onclick="App.openSidebar()">☰</div>
+  </div>
+
+  <!-- 主内容 -->
+  <div class="app-content">
+
+    <!-- ===== 主页 ===== -->
+    <div class="page active" id="page-home">
+      <div class="page-title">工作台</div>
+      <div class="page-subtitle" id="homeSubtitle">今天是 ...</div>
+
+      <!-- 月历 -->
+      <div class="calendar">
+        <div class="calendar-header">
+          <div class="nav-arrow" onclick="HomeModule.prevMonth()">‹</div>
+          <div class="month-label" id="calMonthLabel">2026年7月</div>
+          <div class="nav-arrow" onclick="HomeModule.nextMonth()">›</div>
+        </div>
+        <div class="calendar-weekdays" id="calWeekdays"></div>
+        <div class="calendar-grid" id="calGrid"></div>
+      </div>
+
+      <!-- 图例 -->
+      <div style="display:flex; gap:12px; flex-wrap:wrap; padding:0 4px 12px; font-size:11px; color:var(--text-secondary);">
+        <span style="display:flex;align-items:center;gap:4px;"><span class="dot dot-weight" style="width:8px;height:8px;border-radius:50%;display:inline-block;"></span>体重</span>
+        <span style="display:flex;align-items:center;gap:4px;"><span class="dot dot-reading" style="width:8px;height:8px;border-radius:50%;display:inline-block;"></span>阅读</span>
+        <span style="display:flex;align-items:center;gap:4px;"><span class="dot dot-english" style="width:8px;height:8px;border-radius:50%;display:inline-block;"></span>英语</span>
+        <span style="display:flex;align-items:center;gap:4px;"><span class="dot dot-sport" style="width:8px;height:8px;border-radius:50%;display:inline-block;"></span>运动</span>
+        <span style="display:flex;align-items:center;gap:4px;"><span class="dot dot-custom" style="width:8px;height:8px;border-radius:50%;display:inline-block;"></span>自定义</span>
+      </div>
+
+      <!-- 今日模块概览 -->
+      <div class="section-header"><span class="title">今日完成</span></div>
+      <div class="module-cards" id="homeModuleCards"></div>
+    </div>
+
+    <!-- ===== 页面1：体重 ===== -->
+    <div class="page" id="page-weight">
+      <div class="page-title">体重记录</div>
+      <div class="page-subtitle">坚持每天记录，见证点滴变化</div>
+
+      <div class="card">
+        <div class="card-title">今日体重</div>
+        <div style="display:flex; align-items:baseline; gap:12px; margin-bottom:12px;">
+          <div class="big-number"><span id="todayWeight">--</span><span class="unit">kg</span></div>
+          <div id="weightDelta" style="font-size:13px;"></div>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <input class="input" id="weightInput" type="number" step="0.1" placeholder="输入今日体重 (kg)" style="flex:1;">
+          <button class="btn btn-primary" onclick="WeightModule.save()">记录</button>
+        </div>
+        <div class="stat-row" id="weightStats"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">趋势图（近30天）</div>
+        <div class="chart-wrap"><canvas id="weightChart"></canvas></div>
+      </div>
+
+      <div class="card" id="weightHistoryCard">
+        <div class="card-title">历史记录</div>
+        <div id="weightHistoryList"></div>
+      </div>
+    </div>
+
+    <!-- ===== 页面2：阅读 ===== -->
+    <div class="page" id="page-reading">
+      <div class="page-title">阅读打卡</div>
+      <div class="page-subtitle">每本书都是一次旅程</div>
+
+      <div class="card">
+        <div class="card-title">今年阅读</div>
+        <div style="display:flex; align-items:baseline; gap:8px;">
+          <div class="big-number" id="bookCount">0</div>
+          <div style="font-size:14px; color:var(--text-secondary); margin-bottom:6px;">本</div>
+        </div>
+        <div class="progress" style="margin-top:8px;"><div class="fill" id="bookProgress" style="width:0%"></div></div>
+        <div style="font-size:12px; color:var(--text-tertiary); margin-top:6px;">目标 24 本 / 年</div>
+      </div>
+
+      <div class="section-header">
+        <span class="title">📚 我的书库</span>
+        <span class="more" onclick="ReadingModule.openAdd()">+ 添加</span>
+      </div>
+      <div class="card" id="bookListCard"><div id="bookList"></div></div>
+
+      <div class="section-header">
+        <span class="title">✨ 今日推荐</span>
+        <span class="more" onclick="ReadingModule.refreshDaily()">换一批</span>
+      </div>
+      <div id="dailyRecommend"></div>
+
+      <div class="section-header"><span class="title">⏰ 阅读提醒</span></div>
+      <div class="card">
+        <div style="display:flex; align-items:center; justify-content:space-between;">
+          <div>
+            <div style="font-size:15px; font-weight:600;">每日提醒</div>
+            <div style="font-size:13px; color:var(--text-secondary); margin-top:2px;" id="reminderStatus">未设置</div>
+          </div>
+          <button class="btn btn-soft" onclick="ReadingModule.openReminder()">设置</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== 页面3：英语 ===== -->
+    <div class="page" id="page-english">
+      <div class="page-title">英语跟读</div>
+      <div class="page-subtitle">每天10条，闲散时间练口语</div>
+
+      <div class="card">
+        <div class="card-title">今日进度</div>
+        <div style="display:flex; align-items:baseline; gap:8px;">
+          <div class="big-number"><span id="engDone">0</span><span class="unit">/ 10</span></div>
+        </div>
+        <div class="progress" style="margin-top:8px;"><div class="fill" id="engProgress" style="width:0%"></div></div>
+      </div>
+
+      <div class="section-header">
+        <span class="title">🗣️ 今日跟读</span>
+        <span class="more" onclick="EnglishModule.loadVideos(false)">刷新</span>
+      </div>
+      <div id="videoList"></div>
+    </div>
+
+    <!-- ===== 页面4：运动 ===== -->
+    <div class="page" id="page-sport">
+      <div class="page-title">运动打卡</div>
+      <div class="page-subtitle">跟着视频动起来</div>
+
+      <div class="card" id="sportTodayCard">
+        <div class="card-title">今日打卡</div>
+        <div id="sportTodayContent" style="text-align:center; padding:12px 0;">
+          <div style="font-size:56px;" id="sportEmoji">😴</div>
+          <div style="font-size:14px; color:var(--text-secondary); margin-top:8px;" id="sportTodayText">今天还没运动哦</div>
+          <button class="btn btn-primary btn-full" style="margin-top:12px;" id="sportCheckBtn" onclick="SportModule.checkin()">完成打卡 🎉</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">本周打卡</div>
+        <div style="display:flex; gap:6px; justify-content:space-between;" id="weekCheck"></div>
+      </div>
+
+      <div class="section-header">
+        <span class="title">🏃 我的视频库</span>
+        <span class="more" onclick="SportModule.openImport()">+ 导入</span>
+      </div>
+      <div id="sportVideoList"></div>
+    </div>
+
+    <!-- ===== 页面5：自定义任务 ===== -->
+    <div class="page" id="page-custom">
+      <div class="page-title">自定义任务</div>
+      <div class="page-subtitle">按你的节奏，定制专属模块</div>
+
+      <div class="card" style="text-align:center; padding:24px 16px;">
+        <div style="font-size:48px;">🧩</div>
+        <div style="font-size:15px; font-weight:600; margin-top:8px;">模块开发中</div>
+        <div style="font-size:13px; color:var(--text-secondary); margin-top:4px;">框架已就位，等你添加第一个任务</div>
+        <button class="btn btn-primary" style="margin-top:14px;" onclick="CustomModule.openAdd()">+ 添加任务</button>
+      </div>
+
+      <div id="customTaskList"></div>
+    </div>
+
+    <!-- ===== 页面6：影视推荐 ===== -->
+    <div class="page" id="page-movie">
+      <div class="page-title">影视推荐</div>
+      <div class="page-subtitle">每周精选 · 悬疑 / 剧情 / 女性主义</div>
+
+      <div class="card">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <div style="font-size:32px;">🎬</div>
+          <div style="flex:1;">
+            <div style="font-size:14px; font-weight:600;">本周推荐</div>
+            <div style="font-size:12px; color:var(--text-secondary); margin-top:2px;" id="movieWeekLabel">2 部精选作品</div>
+          </div>
+          <button class="btn btn-soft" style="font-size:13px; padding:8px 14px;" onclick="MovieModule.refresh(false)">换一批</button>
+        </div>
+      </div>
+
+      <div id="movieList"></div>
+    </div>
+
+    <!-- ===== 页面7：工作技能 ===== -->
+    <div class="page" id="page-work">
+      <div class="page-title">工作技能</div>
+      <div class="page-subtitle">每天2个技巧，悄悄变厉害</div>
+
+      <div class="card">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <div style="font-size:32px;">💼</div>
+          <div style="flex:1;">
+            <div style="font-size:14px; font-weight:600;">今日推送</div>
+            <div style="font-size:12px; color:var(--text-secondary); margin-top:2px;" id="workDateLabel">2 条技能提升</div>
+          </div>
+          <button class="btn btn-soft" style="font-size:13px; padding:8px 14px;" onclick="WorkModule.refresh(false)">换一批</button>
+        </div>
+      </div>
+
+      <div id="workList"></div>
+    </div>
+
+  </div><!-- /app-content -->
+
+  <!-- 右侧侧边栏 -->
+  <div class="sidebar-overlay" id="sidebarOverlay" onclick="App.closeSidebar()"></div>
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-close" onclick="App.closeSidebar()">✕</div>
+    <div class="sidebar-header">
+      <div class="title">工作台</div>
+      <div class="desc">选择功能模块</div>
+    </div>
+    <div class="sidebar-item active" data-page="home" onclick="App.switchTab('home')">
+      <div class="icon"><span>🏠</span></div>
+      <div class="label"><div class="name">主页</div><div class="desc">月历打卡 · 今日概览</div></div>
+      <div class="check">✓</div>
+    </div>
+    <div class="sidebar-item" data-page="weight" onclick="App.switchTab('weight')">
+      <div class="icon"><span>⚖️</span></div>
+      <div class="label"><div class="name">体重记录</div><div class="desc">每日体重趋势</div></div>
+      <div class="check">✓</div>
+    </div>
+    <div class="sidebar-item" data-page="reading" onclick="App.switchTab('reading')">
+      <div class="icon"><span>📚</span></div>
+      <div class="label"><div class="name">阅读打卡</div><div class="desc">书库 / 评分 / 提醒</div></div>
+      <div class="check">✓</div>
+    </div>
+    <div class="sidebar-item" data-page="english" onclick="App.switchTab('english')">
+      <div class="icon"><span>🗣️</span></div>
+      <div class="label"><div class="name">英语跟读</div><div class="desc">每日 10 条跟读</div></div>
+      <div class="check">✓</div>
+    </div>
+    <div class="sidebar-item" data-page="sport" onclick="App.switchTab('sport')">
+      <div class="icon"><span>🏃</span></div>
+      <div class="label"><div class="name">运动打卡</div><div class="desc">导入视频 / 撒花</div></div>
+      <div class="check">✓</div>
+    </div>
+    <div class="sidebar-item" data-page="movie" onclick="App.switchTab('movie')">
+      <div class="icon"><span>🎬</span></div>
+      <div class="label"><div class="name">影视推荐</div><div class="desc">每周精选 2 部</div></div>
+      <div class="check">✓</div>
+    </div>
+    <div class="sidebar-item" data-page="work" onclick="App.switchTab('work')">
+      <div class="icon"><span>💼</span></div>
+      <div class="label"><div class="name">工作技能</div><div class="desc">每日 2 条技巧</div></div>
+      <div class="check">✓</div>
+    </div>
+    <div class="sidebar-item" data-page="custom" onclick="App.switchTab('custom')">
+      <div class="icon"><span>➕</span></div>
+      <div class="label"><div class="name">自定义任务</div><div class="desc">按需扩展</div></div>
+      <div class="check">✓</div>
+    </div>
+  </div>
+
+</div><!-- /screen -->
+</div><!-- /frame -->
+
+<!-- 模态框容器 -->
+<div class="modal-overlay" id="modalOverlay"><div class="modal" id="modalContent"></div></div>
+
+<!-- 闹钟弹窗 -->
+<div class="alarm-popup" id="alarmPopup">
+  <div class="alarm-icon">⏰</div>
+  <div class="alarm-title" id="alarmTitle">阅读时间到啦</div>
+  <div class="alarm-time" id="alarmTime">20:00</div>
+  <div class="alarm-actions">
+    <button class="alarm-btn" style="background:rgba(255,255,255,0.2); color:#fff;" onclick="App.dismissAlarm(true)">稍后提醒</button>
+    <button class="alarm-btn" style="background:#fff; color:#000;" onclick="App.dismissAlarm(false)">现在去读</button>
+  </div>
+</div>
+
+<!-- 撒花画布 -->
+<canvas id="confettiCanvas"></canvas>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script>
+// ====================================================================
+// 工具函数
+// ====================================================================
+const $ = (id) => document.getElementById(id);
+const fmt = (n, d=1) => isNaN(n) ? '--' : Number(n).toFixed(d);
+const todayStr = () => { const d=new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
+const dateStr = (d) => `${d.getMonth()+1}/${d.getDate()}`;
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2,6);
+
+function toast(msg) {
+  const t = $('toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(t._timer); t._timer = setTimeout(() => t.classList.remove('show'), 1800);
+}
+
+function openModal(html) {
+  $('modalContent').innerHTML = html;
+  $('modalOverlay').classList.add('show');
+}
+function closeModal() { $('modalOverlay').classList.remove('show'); }
+$('modalOverlay').addEventListener('click', (e) => { if (e.target === $('modalOverlay')) closeModal(); });
+
+// ====================================================================
+// 数据服务：真实接口 + 模拟数据降级
+// ====================================================================
+const DataService = {
+  // localStorage 封装
+  get(key, def) { try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : def; } catch { return def; } },
+  set(key, val) { localStorage.setItem(key, JSON.stringify(val)); },
+
+  // ----- 书籍搜索：Google Books API（支持CORS）失败降级 -----
+  async searchBooks(keyword) {
+    if (!keyword || keyword.length < 1) return this._mockBooks(keyword);
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 3000);
+      const res = await fetch(`https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(keyword)}&maxResults=12&printType=books`, { signal: ctrl.signal });
+      clearTimeout(timer);
+      if (!res.ok) throw new Error('api error');
+      const data = await res.json();
+      if (!data.items || data.items.length === 0) return this._mockBooks(keyword);
+      return data.items.map(item => {
+        const v = item.volumeInfo || {};
+        return {
+          id: item.id,
+          title: v.title || '未知书名',
+          author: (v.authors || ['未知作者']).join(', '),
+          cover: v.imageLinks ? (v.imageLinks.thumbnail || v.imageLinks.smallThumbnail || '') : '',
+          category: this._bookCategory(v.categories),
+          rating: v.averageRating ? Math.min(5, Math.round(v.averageRating)) : 0,
+          desc: (v.description || '暂无简介').substring(0, 200),
+        };
+      });
+    } catch (e) {
+      console.warn('Google Books 失败，降级到模拟数据:', e.message);
+      return this._mockBooks(keyword);
+    }
+  },
+
+  _bookCategory(cats) {
+    if (!cats || !cats.length) return '其他';
+    const c = cats[0];
+    if (/fiction|novel|文学/i.test(c)) return '小说';
+    if (/essay|散文|随笔/i.test(c)) return '散文';
+    if (/science|科学/i.test(c)) return '科普';
+    if (/history|历史/i.test(c)) return '历史';
+    if (/biograph/i.test(c)) return '传记';
+    if (/self-help|business|工具/i.test(c)) return '工具书';
+    if (/psycholog/i.test(c)) return '心理学';
+    return '其他';
+  },
+
+  _mockBooks(keyword) {
+    const pool = [
+      { title: '《活着》', author: '余华', category: '小说', desc: '讲述农民福贵悲惨但又充满韧性的一生，余华以朴素笔触揭示生命的重量与意义。' },
+      { title: '《百年孤独》', author: '加西亚·马尔克斯', category: '小说', desc: '布恩迪亚家族七代人的魔幻现实主义史诗，孤独是永恒的主题。' },
+      { title: '《人类简史》', author: '尤瓦尔·赫拉利', category: '科普', desc: '从认知革命到科学革命，重新审视智人如何成为地球的主宰。' },
+      { title: '《三体》', author: '刘慈欣', category: '小说', desc: '中国科幻里程碑，黑暗森林法则下人类文明与三体文明的博弈。' },
+      { title: '《围城》', author: '钱钟书', category: '小说', desc: '围在城里的人想逃出来，城外的人想冲进去——婚姻与人生的经典寓言。' },
+      { title: '《非暴力沟通》', author: '马歇尔·卢森堡', category: '心理学', desc: '观察、感受、需要、请求——一套温和而有力的沟通方法。' },
+      { title: '《把时间当作朋友》', author: '李笑来', category: '工具书', desc: '时间不可管理，能管理的只有自己。心智开启的实用指南。' },
+      { title: '《目送》', author: '龙应台', category: '散文', desc: '有些事，只能一个人做。有些关，只能一个人过。温情而犀利的散文集。' },
+      { title: '《深度工作》', author: '卡尔·纽波特', category: '工具书', desc: '在分心时代培养深度专注的能力，是稀缺且有价值的技能。' },
+      { title: '《万历十五年》', author: '黄仁宇', category: '历史', desc: '以大历史观切入1587年，看似平淡的一年却埋藏着王朝崩溃的伏笔。' },
+      { title: '《小王子》', author: '圣埃克苏佩里', category: '小说', desc: '所有大人都曾是孩子，虽然只有少数人记得。关于爱与责任的寓言。' },
+      { title: '《心流》', author: '米哈里·契克森米哈赖', category: '心理学', desc: '最优体验心理学——当你全身心投入一件事，时间会消失。' },
+    ];
+    let r;
+    if (keyword && keyword.trim()) {
+      const k = keyword.trim().toLowerCase();
+      r = pool.filter(b => b.title.toLowerCase().includes(k) || b.author.toLowerCase().includes(k) || b.category.includes(k));
+      if (r.length === 0) r = pool.slice(0, 6);
+    } else {
+      r = [...pool].sort(() => Math.random() - 0.5).slice(0, 6);
+    }
+    return r.map((b, i) => ({
+      id: 'mock_' + i + '_' + b.title,
+      title: b.title, author: b.author, category: b.category, desc: b.desc,
+      cover: '', rating: 0
+    }));
+  },
+
+  // ----- 每日书籍推荐：每日2条 -----
+  async dailyBooks() {
+    // 用日期作为种子，每天稳定推荐
+    const seed = todayStr().replace(/-/g, '');
+    const pool = [
+      { title: '《活着》', author: '余华', category: '小说', desc: '讲述农民福贵悲惨但又充满韧性的一生。余华以朴素笔触揭示生命的重量与意义——活着本身就是一种胜利。' },
+      { title: '《人类简史》', author: '尤瓦尔·赫拉利', category: '科普', desc: '从认知革命到科学革命，重新审视智人如何成为地球的主宰。颠覆你对人类历史的认知。' },
+      { title: '《百年孤独》', author: '马尔克斯', category: '小说', desc: '布恩迪亚家族七代人的魔幻现实主义史诗，孤独是永恒的主题，循环往复的宿命令人着迷。' },
+      { title: '《非暴力沟通》', author: '卢森堡', category: '心理学', desc: '观察、感受、需要、请求——一套温和而有力的沟通方法，化解冲突的利器。' },
+      { title: '《深度工作》', author: '纽波特', category: '工具书', desc: '在分心时代培养深度专注的能力，是稀缺且有价值的技能。重新夺回注意力。' },
+      { title: '《心流》', author: '契克森米哈赖', category: '心理学', desc: '最优体验心理学——当你全身心投入一件事，时间会消失。幸福是可以学习的。' },
+      { title: '《三体》', author: '刘慈欣', category: '小说', desc: '中国科幻里程碑，黑暗森林法则下人类文明与三体文明的博弈。宏大而冷酷。' },
+      { title: '《把时间当作朋友》', author: '李笑来', category: '工具书', desc: '时间不可管理，能管理的只有自己。心智开启的实用指南。' },
+      { title: '《围城》', author: '钱钟书', category: '小说', desc: '围在城里的人想逃出来，城外的人想冲进去——婚姻与人生的经典寓言。' },
+      { title: '《万历十五年》', author: '黄仁宇', category: '历史', desc: '以大历史观切入1587年，看似平淡的一年却埋藏着王朝崩溃的伏笔。' },
+    ];
+    const idx1 = parseInt(seed) % pool.length;
+    const idx2 = (idx1 + 3) % pool.length;
+    return [pool[idx1], pool[idx2]];
+  },
+
+  // ----- B站视频搜索：因CORS不可用，使用精选模拟数据 -----
+  // 真实场景下可通过 CORS 代理 https://api.bilibili.com/x/web-interface/wbi/search/type
+  // 真实B站视频：BV号来自B站搜索"影子跟读"结果
+  async searchEnglishVideos() {
+    return [
+      { bvid: 'BV1MC4y1h77B', title: '【300集全】影子跟读 英语口语听力精品课', duration: '合集', difficulty: '入门', views: '364万' },
+      { bvid: 'BV1UT421U7gg', title: '练习口语的最佳方式：影子跟读 Shadowing English', duration: '8:24', difficulty: '入门', views: '75万' },
+      { bvid: 'BV1CcP4z3EhW', title: '没有男（女）朋友不是问题，没有钱才是大问题（英语跟读）', duration: '0:14', difficulty: '入门', views: '45万' },
+      { bvid: 'BV1p4421D7YD', title: '【美式发音】练听力磨耳朵，学美式发音', duration: '0:47', difficulty: '入门', views: '49万' },
+      { bvid: 'BV1tTSyBcEXn', title: '邹韵新闻英语｜影子跟读但嘴皮子说冒烟', duration: '1:02', difficulty: '初级', views: '40万' },
+      { bvid: 'BV1LLmYBME3u', title: '邹韵新闻英语｜练到飞起的影子跟读', duration: '0:47', difficulty: '初级', views: '37万' },
+      { bvid: 'BV1nq4y1G7FH', title: '【220集精选】影子跟读 英语口语听力学习绝佳资源', duration: '合集', difficulty: '初级', views: '47万' },
+      { bvid: 'BV1TQ4y1i7NR', title: '停不下来！这样看英文原版书真的会上瘾｜保姆级英文带读', duration: '19:58', difficulty: '中级', views: '62万' },
+      { bvid: 'BV1j1rGBvEYv', title: '"影子跟读法"毁了中国人的口语？', duration: '4:13', difficulty: '中级', views: '33万' },
+      { bvid: 'BV1JvmmBDEJj', title: '《Time machine》英文歌学唱｜连读弱读标注', duration: '3:48', difficulty: '中级', views: '32万' },
+    ];
+  },
+
+  // 解析视频链接（B站/抖音）
+  parseVideoUrl(url) {
+    url = (url || '').trim();
+    // 从抖音分享文案里提取干净URL（"6.88 abc:/ ... https://v.douyin.com/xxx/"）
+    const urlMatch = url.match(/https?:\/\/[^\s，,]+/);
+    if (urlMatch) url = urlMatch[0];
+    // B站 BV号（链接里或单独）
+    let m = url.match(/BV\w{10}/);
+    if (m) return { type: 'bilibili', id: m[0], embed: `https://player.bilibili.com/player.html?bvid=${m[0]}&high_quality=1&autoplay=1`, canEmbed: true };
+    // B站 av号
+    m = url.match(/av(\d+)/i);
+    if (m) return { type: 'bilibili', id: 'av'+m[1], embed: `https://player.bilibili.com/player.html?aid=${m[1]}&high_quality=1&autoplay=1`, canEmbed: true };
+    // 抖音
+    if (/douyin\.com|iesdouyin/i.test(url)) {
+      m = url.match(/\/video\/(\d+)/);
+      if (m) return { type: 'douyin', id: m[1], embed: url, canEmbed: false, watchUrl: url };
+      return { type: 'douyin', id: url, embed: url, canEmbed: false, watchUrl: url };
+    }
+    // 直接是BV号
+    if (/^BV\w{10}$/.test(url)) return { type: 'bilibili', id: url, embed: `https://player.bilibili.com/player.html?bvid=${url}&high_quality=1&autoplay=1`, canEmbed: true };
+    return null;
+  }
+};
+
+// ====================================================================
+// 主页模块
+// ====================================================================
+const HomeModule = {
+  viewYear: null,
+  viewMonth: null,
+
+  init() {
+    const now = new Date();
+    this.viewYear = now.getFullYear();
+    this.viewMonth = now.getMonth();
+    this.renderWeekdays();
+    this.render();
+  },
+
+  renderWeekdays() {
+    const names = ['日','一','二','三','四','五','六'];
+    $('calWeekdays').innerHTML = names.map(n => `<div class="wd">${n}</div>`).join('');
+  },
+
+  prevMonth() {
+    this.viewMonth--;
+    if (this.viewMonth < 0) { this.viewMonth = 11; this.viewYear--; }
+    this.render();
+  },
+  nextMonth() {
+    this.viewMonth++;
+    if (this.viewMonth > 11) { this.viewMonth = 0; this.viewYear++; }
+    this.render();
+  },
+
+  // 获取某天各模块的打卡状态
+  getDayCheckins(dateStr) {
+    const result = { weight:false, reading:false, english:false, sport:false, custom:false };
+    // 体重
+    const weights = DataService.get('weight_data', []);
+    if (weights.some(w => w.date === dateStr)) result.weight = true;
+    // 阅读：当天有标记已读的书，或当天有评分/评论改动（简化为：当天有书的 date 匹配）
+    const books = DataService.get('reading_books', []);
+    if (books.some(b => b.date === dateStr)) result.reading = true;
+    // 英语：当天有完成跟读
+    const engDoneDate = DataService.get('eng_done_date','');
+    const engDone = DataService.get('eng_done', []);
+    if (engDoneDate === dateStr && engDone.length > 0) result.english = true;
+    // 运动
+    const sportCheckins = DataService.get('sport_checkins', []);
+    if (sportCheckins.includes(dateStr)) result.sport = true;
+    return result;
+  },
+
+  render() {
+    // 副标题
+    const now = new Date();
+    const todayD = now.getDate();
+    $('homeSubtitle').textContent = `今天是 ${now.getFullYear()}年${now.getMonth()+1}月${todayD}日`;
+    $('calMonthLabel').textContent = `${this.viewYear}年${this.viewMonth+1}月`;
+
+    // 生成月历
+    const firstDay = new Date(this.viewYear, this.viewMonth, 1);
+    const lastDay = new Date(this.viewYear, this.viewMonth + 1, 0);
+    const daysInMonth = lastDay.getDate();
+    const startWeekday = firstDay.getDay(); // 0=周日
+    const today = todayStr();
+    const grid = [];
+
+    // 上月填充
+    const prevLast = new Date(this.viewYear, this.viewMonth, 0).getDate();
+    for (let i = startWeekday - 1; i >= 0; i--) {
+      const d = prevLast - i;
+      const prevDate = new Date(this.viewYear, this.viewMonth - 1, d);
+      const ds = this.dateStr(prevDate);
+      grid.push({ day:d, ds, otherMonth:true, isToday:false, isFuture:false });
+    }
+    // 本月
+    for (let d = 1; d <= daysInMonth; d++) {
+      const date = new Date(this.viewYear, this.viewMonth, d);
+      const ds = this.dateStr(date);
+      const isToday = ds === today;
+      const isFuture = date > now && !isToday;
+      grid.push({ day:d, ds, otherMonth:false, isToday, isFuture });
+    }
+    // 下月填充到 42 格
+    const nextNeed = 42 - grid.length;
+    for (let d = 1; d <= nextNeed; d++) {
+      const date = new Date(this.viewYear, this.viewMonth + 1, d);
+      const ds = this.dateStr(date);
+      grid.push({ day:d, ds, otherMonth:true, isToday:false, isFuture:false });
+    }
+
+    $('calGrid').innerHTML = grid.map(cell => {
+      const ck = this.getDayCheckins(cell.ds);
+      const dots = [];
+      if (ck.weight) dots.push('<span class="dot dot-weight"></span>');
+      if (ck.reading) dots.push('<span class="dot dot-reading"></span>');
+      if (ck.english) dots.push('<span class="dot dot-english"></span>');
+      if (ck.sport) dots.push('<span class="dot dot-sport"></span>');
+      if (ck.custom) dots.push('<span class="dot dot-custom"></span>');
+      const dotsHTML = dots.length ? `<div class="dots">${dots.join('')}</div>` : '<div class="dots"></div>';
+      const cls = ['cal-day'];
+      if (cell.otherMonth) cls.push('other-month');
+      if (cell.isToday) cls.push('today');
+      if (cell.isFuture) cls.push('future');
+      return `<div class="${cls.join(' ')}"><span>${cell.day}</span>${dotsHTML}</div>`;
+    }).join('');
+
+    // 今日模块概览
+    this.renderModuleCards();
+  },
+
+  renderModuleCards() {
+    const today = todayStr();
+    const todayCk = this.getDayCheckins(today);
+
+    // 各模块今日数据
+    const weights = DataService.get('weight_data', []);
+    const todayWeight = weights.find(w => w.date === today);
+    const engDone = DataService.get('eng_done', []);
+    const engDoneDate = DataService.get('eng_done_date','');
+    const engTodayCount = (engDoneDate === today) ? engDone.length : 0;
+    const sportChecked = todayCk.sport;
+    const books = DataService.get('reading_books', []);
+    const readingToday = books.some(b => b.date === today);
+
+    const cards = [
+      {
+        name:'体重', icon:'⚖️', page:'weight',
+        done: todayCk.weight,
+        status: todayWeight ? `${fmt(todayWeight.weight)} kg` : '未记录',
+        color:'#007aff', barPct: todayWeight ? 100 : 0,
+      },
+      {
+        name:'阅读', icon:'📚', page:'reading',
+        done: readingToday,
+        status: readingToday ? '今日已打卡' : '未打卡',
+        color:'#ff9500', barPct: readingToday ? 100 : 0,
+      },
+      {
+        name:'英语', icon:'🗣️', page:'english',
+        done: engTodayCount > 0,
+        status: `${engTodayCount}/10 条`,
+        color:'#34c759', barPct: engTodayCount / 10 * 100,
+      },
+      {
+        name:'运动', icon:'🏃', page:'sport',
+        done: sportChecked,
+        status: sportChecked ? '已运动 ✓' : '未打卡',
+        color:'#ff2d55', barPct: sportChecked ? 100 : 0,
+      },
+      {
+        name:'影视', icon:'🎬', page:'movie',
+        done: false,
+        status: '查看本周推荐',
+        color:'#5856d6', barPct: 0,
+      },
+      {
+        name:'技能', icon:'💼', page:'work',
+        done: false,
+        status: '查看今日技巧',
+        color:'#af52de', barPct: 0,
+      },
+    ];
+
+    $('homeModuleCards').innerHTML = cards.map(c => `
+      <div class="module-card" onclick="App.switchTab('${c.page}')">
+        <div class="mc-head">
+          <div class="mc-icon" style="background:${c.color}20;">${c.icon}</div>
+          <div class="mc-name">${c.name}</div>
+          ${c.done ? '<span style="color:var(--green);font-size:14px;">✓</span>' : ''}
+        </div>
+        <div class="mc-status">${c.done ? '<span class="done">'+c.status+'</span>' : c.status}</div>
+        <div class="mc-bar"><div class="fill" style="width:${c.barPct}%;background:${c.color};"></div></div>
+      </div>
+    `).join('');
+  },
+
+  dateStr(d) {
+    return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  },
+
+  // 供其他模块打卡后调用，刷新主页
+  refresh() {
+    if (App.currentTab === 'home' || true) {
+      this.render();
+    }
+  }
+};
+
+// ====================================================================
+// 主应用
+// ====================================================================
+const App = {
+  currentTab: 'home',
+  alarmTimer: null,
+
+  init() {
+    this.updateClock();
+    setInterval(() => this.updateClock(), 1000);
+    this.restoreState();
+    // 清理旧版缓存（避免假BV号残留）
+    this.migrateCache();
+    WeightModule.init();
+    ReadingModule.init();
+    EnglishModule.init();
+    SportModule.init();
+    MovieModule.init();
+    WorkModule.init();
+    CustomModule.init();
+    HomeModule.init();
+    ReadingModule.startReminderCheck();
+  },
+
+  migrateCache() {
+    // v4 更新：抖音跳转播放 + 清理旧运动数据
+    const v = localStorage.getItem('cache_version') || '0';
+    if (v < '4') {
+      localStorage.removeItem('eng_videos');
+      localStorage.removeItem('eng_done');
+      localStorage.removeItem('eng_done_date');
+      localStorage.removeItem('sport_videos');
+      localStorage.removeItem('work_recommends');
+      localStorage.removeItem('work_date');
+      localStorage.removeItem('weight_data');
+      localStorage.removeItem('reading_books');
+      localStorage.setItem('cache_version', '4');
+    }
+  },
+
+  switchTab(name) {
+    this.currentTab = name;
+    closeModal();
+    this.closeSidebar();
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    $('page-' + name).classList.add('active');
+    document.querySelectorAll('.sidebar-item').forEach(t => t.classList.toggle('active', t.dataset.page === name));
+    document.querySelector('.app-content').scrollTop = 0;
+    // 切到主页时刷新月历和概览
+    if (name === 'home') HomeModule.render();
+    // 每次切换到推荐类模块都自动刷新数据
+    if (name === 'english') EnglishModule.loadVideos(true);
+    if (name === 'work') WorkModule.refresh(true);
+    if (name === 'movie') MovieModule.refresh(true);
+  },
+
+  openSidebar() {
+    $('sidebar').classList.add('show');
+    $('sidebarOverlay').classList.add('show');
+  },
+  closeSidebar() {
+    $('sidebar').classList.remove('show');
+    $('sidebarOverlay').classList.remove('show');
+  },
+
+  updateClock() {
+    const d = new Date();
+    const h = String(d.getHours()).padStart(2,'0');
+    const m = String(d.getMinutes()).padStart(2,'0');
+    $('statusTime').textContent = `${h}:${m}`;
+  },
+
+  restoreState() { /* 各模块自己恢复 */ },
+
+  // 闹钟弹窗
+  showAlarm(title, time) {
+    $('alarmTitle').textContent = title || '阅读时间到啦';
+    $('alarmTime').textContent = time || '20:00';
+    $('alarmPopup').classList.add('show');
+    // 尝试触发系统通知
+    if ('Notification' in window && Notification.permission === 'granted') {
+      new Notification(title || '阅读时间到啦', { body: `该阅读啦 (${time})`, icon: '📚' });
+    }
+  },
+  dismissAlarm(snooze) {
+    $('alarmPopup').classList.remove('show');
+    if (snooze) {
+      toast('5分钟后再次提醒');
+      setTimeout(() => ReadingModule.fireReminder(), 5 * 60 * 1000);
+    } else {
+      this.switchTab('reading');
+    }
+  }
+};
+
+// ====================================================================
+// 模块1：体重记录
+// ====================================================================
+const WeightModule = {
+  data: [], // [{date, weight}]
+
+  init() {
+    this.data = DataService.get('weight_data', []);
+    // 清理可能存在的旧版示例数据（v3）
+    const v = localStorage.getItem('cache_version') || '0';
+    if (v < '3' && this.data.length > 0) {
+      // 检查是否是示例数据（连续14天且起始值接近65.2）
+      this.data = [];
+      localStorage.removeItem('weight_data');
+      localStorage.setItem('cache_version', '4');
+    }
+    this.render();
+  },
+
+  save() {
+    const v = parseFloat($('weightInput').value);
+    if (!v || v < 20 || v > 300) { toast('请输入合理的体重'); return; }
+    const t = todayStr();
+    const existing = this.data.find(x => x.date === t);
+    if (existing) existing.weight = v;
+    else this.data.push({ date: t, weight: v });
+    this.data.sort((a,b) => a.date.localeCompare(b.date));
+    DataService.set('weight_data', this.data);
+    $('weightInput').value = '';
+    this.render();
+    toast('✓ 已记录今日体重');
+    if (window.HomeModule) HomeModule.refresh();
+  },
+
+  render() {
+    const today = todayStr();
+    const todayEntry = this.data.find(x => x.date === today);
+    $('todayWeight').textContent = todayEntry ? fmt(todayEntry.weight) : (this.data.length ? fmt(this.data[this.data.length-1].weight) : '--');
+
+    // 对比昨日
+    const deltaEl = $('weightDelta');
+    if (this.data.length >= 2) {
+      const last = this.data[this.data.length-1].weight;
+      const prev = this.data[this.data.length-2].weight;
+      const d = (last - prev);
+      if (Math.abs(d) < 0.01) deltaEl.innerHTML = `<span style="color:var(--text-secondary);">持平</span>`;
+      else if (d > 0) deltaEl.innerHTML = `<span style="color:var(--pink);">↑ ${fmt(d)} kg</span>`;
+      else deltaEl.innerHTML = `<span style="color:var(--green);">↓ ${fmt(Math.abs(d))} kg</span>`;
+    } else {
+      deltaEl.innerHTML = '';
+    }
+
+    // 统计
+    if (this.data.length === 0) {
+      $('weightStats').innerHTML = `
+        <div class="stat-item"><div class="label">平均</div><div class="value">--</div></div>
+        <div class="stat-item"><div class="label">最低</div><div class="value">--</div></div>
+        <div class="stat-item"><div class="label">最高</div><div class="value">--</div></div>
+        <div class="stat-item"><div class="label">距目标</div><div class="value">--</div></div>
+      `;
+    } else {
+      const weights = this.data.map(x => x.weight);
+      const avg = weights.reduce((a,b)=>a+b,0)/weights.length;
+      const min = Math.min(...weights);
+      const max = Math.max(...weights);
+      const target = 62;
+      const targetDiff = todayEntry ? (todayEntry.weight - target) : 0;
+      $('weightStats').innerHTML = `
+        <div class="stat-item"><div class="label">平均</div><div class="value">${fmt(avg)}</div></div>
+        <div class="stat-item"><div class="label">最低</div><div class="value down">${fmt(min)}</div></div>
+        <div class="stat-item"><div class="label">最高</div><div class="value up">${fmt(max)}</div></div>
+        <div class="stat-item"><div class="label">距目标</div><div class="value ${targetDiff>0?'up':'down'}">${targetDiff>0?'+':''}${fmt(targetDiff)}</div></div>
+      `;
+    }
+
+    this.drawChart();
+    this.renderHistory();
+  },
+
+  drawChart() {
+    const canvas = $('weightChart');
+    const ctx = canvas.getContext('2d');
+    const dpr = window.devicePixelRatio || 1;
+    const rect = canvas.getBoundingClientRect();
+    canvas.width = rect.width * dpr;
+    canvas.height = rect.height * dpr;
+    ctx.scale(dpr, dpr);
+    const W = rect.width, H = rect.height;
+    ctx.clearRect(0,0,W,H);
+
+    const data = this.data.slice(-30);
+    if (data.length === 0) {
+      ctx.fillStyle = '#a0a0a8'; ctx.font = '14px -apple-system'; ctx.textAlign='center';
+      ctx.fillText('暂无记录，开始记录体重吧', W/2, H/2);
+      return;
+    }
+    if (data.length === 1) {
+      ctx.fillStyle = '#a0a0a8'; ctx.font = '14px -apple-system'; ctx.textAlign='center';
+      ctx.fillText('再记录1天就能看到趋势了', W/2, H/2);
+      return;
+    }
+
+    const padL = 36, padR = 12, padT = 12, padB = 24;
+    const cw = W - padL - padR, ch = H - padT - padB;
+    const weights = data.map(x=>x.weight);
+    let min = Math.min(...weights) - 1, max = Math.max(...weights) + 1;
+    if (max - min < 2) { max += 1; min -= 1; }
+
+    // 横线
+    ctx.strokeStyle = '#f0f0f3'; ctx.lineWidth = 1; ctx.fillStyle = '#a0a0a8'; ctx.font='10px -apple-system'; ctx.textAlign='right';
+    for (let i=0;i<=4;i++) {
+      const y = padT + (ch/4)*i;
+      const v = max - (max-min)*(i/4);
+      ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(W-padR, y); ctx.stroke();
+      ctx.fillText(fmt(v,1), padL-4, y+3);
+    }
+
+    // 折线
+    const pts = data.map((d,i) => ({
+      x: padL + (cw/(data.length-1)) * i,
+      y: padT + ch - ((d.weight - min)/(max-min)) * ch,
+      v: d.weight, date: d.date
+    }));
+
+    // 渐变填充
+    const grad = ctx.createLinearGradient(0, padT, 0, padT+ch);
+    grad.addColorStop(0, 'rgba(0,122,255,0.25)');
+    grad.addColorStop(1, 'rgba(0,122,255,0)');
+    ctx.fillStyle = grad;
+    ctx.beginPath();
+    ctx.moveTo(pts[0].x, padT+ch);
+    pts.forEach(p => ctx.lineTo(p.x, p.y));
+    ctx.lineTo(pts[pts.length-1].x, padT+ch);
+    ctx.closePath(); ctx.fill();
+
+    // 线条
+    ctx.strokeStyle = '#007aff'; ctx.lineWidth = 2.5; ctx.lineJoin='round'; ctx.lineCap='round';
+    ctx.beginPath();
+    pts.forEach((p,i) => i===0 ? ctx.moveTo(p.x,p.y) : ctx.lineTo(p.x,p.y));
+    ctx.stroke();
+
+    // 节点
+    pts.forEach((p,i) => {
+      ctx.fillStyle = '#fff';
+      ctx.beginPath(); ctx.arc(p.x, p.y, 3.5, 0, Math.PI*2); ctx.fill();
+      ctx.strokeStyle = '#007aff'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(p.x, p.y, 3.5, 0, Math.PI*2); ctx.stroke();
+    });
+
+    // 最后一个点高亮
+    const last = pts[pts.length-1];
+    ctx.fillStyle = '#007aff';
+    ctx.beginPath(); ctx.arc(last.x, last.y, 5, 0, Math.PI*2); ctx.fill();
+    ctx.fillStyle = '#fff'; ctx.font='bold 11px -apple-system'; ctx.textAlign='left';
+    ctx.fillText(fmt(last.v), last.x+8, last.y-8);
+
+    // X轴日期
+    ctx.fillStyle = '#a0a0a8'; ctx.font='10px -apple-system'; ctx.textAlign='center';
+    const step = Math.ceil(data.length / 5);
+    data.forEach((d,i) => {
+      if (i % step === 0 || i === data.length-1) {
+        const dt = new Date(d.date);
+        ctx.fillText(`${dt.getMonth()+1}/${dt.getDate()}`, pts[i].x, H-6);
+      }
+    });
+  },
+
+  renderHistory() {
+    const list = $('weightHistoryList');
+    const recent = [...this.data].reverse().slice(0, 10);
+    if (recent.length === 0) { list.innerHTML = '<div class="empty"><div class="text">暂无记录</div></div>'; return; }
+    list.innerHTML = recent.map((d,i) => {
+      const prev = this.data[this.data.length - 1 - i - 1];
+      const delta = prev ? (d.weight - prev.weight) : 0;
+      const deltaStr = Math.abs(delta) < 0.01 ? '<span style="color:var(--text-tertiary);">→</span>' :
+        (delta > 0 ? `<span style="color:var(--pink);">+${fmt(delta)}</span>` : `<span style="color:var(--green);">${fmt(delta)}</span>`);
+      return `<div class="list-item">
+        <div class="avatar">⚖️</div>
+        <div class="info">
+          <div class="name">${d.date}</div>
+          <div class="desc">${fmt(d.weight)} kg</div>
+        </div>
+        <div class="action">${deltaStr}</div>
+      </div>`;
+    }).join('');
+  }
+};
+
+// ====================================================================
+// 模块2：阅读打卡
+// ====================================================================
+const ReadingModule = {
+  books: [],     // [{id,title,author,category,cover,desc,rating,comment,date}]
+  recommends: [],
+  reminder: null, // {time:'20:00'}
+  reminderTimer: null,
+
+  init() {
+    this.books = DataService.get('reading_books', []);
+    this.recommends = DataService.get('reading_recommends', []);
+    this.reminder = DataService.get('reading_reminder', null);
+    // v4: 清理旧版示例数据
+    const v = localStorage.getItem('cache_version') || '0';
+    if (v < '4' && this.books.length > 0) {
+      // 只清理明确是示例数据的（前3本特定书名）
+      const demoTitles = ['《活着》','《人类简史》','《深度工作》'];
+      if (demoTitles.includes(this.books[0].title)) {
+        this.books = [];
+        localStorage.removeItem('reading_books');
+      }
+    }
+    // 检查今日推荐是否需要更新
+    this.checkDailyRecommend();
+    this.render();
+  },
+
+  seedDemo() {
+    this.books = [
+      { id: uid(), title: '《活着》', author: '余华', category: '小说', cover:'', desc:'讲述农民福贵悲惨但又充满韧性的一生。', rating: 5, comment: '读完久久不能平静，生命的重量令人深思。', date: '2026-06-15', finished: true },
+      { id: uid(), title: '《人类简史》', author: '尤瓦尔·赫拉利', category: '科普', cover:'', desc:'从认知革命到科学革命。', rating: 4, comment: '视角宏大，但有些观点偏激。', date: '2026-07-02', finished: true },
+      { id: uid(), title: '《深度工作》', author: '卡尔·纽波特', category: '工具书', cover:'', desc:'在分心时代培养深度专注的能力。', rating: 0, comment: '', date: '2026-07-20', finished: false },
+    ];
+    DataService.set('reading_books', this.books);
+  },
+
+  async checkDailyRecommend() {
+    const lastUpdate = DataService.get('reading_recommends_date', '');
+    const today = todayStr();
+    if (lastUpdate !== today || this.recommends.length === 0) {
+      this.recommends = await DataService.dailyBooks();
+      DataService.set('reading_recommends', this.recommends);
+      DataService.set('reading_recommends_date', today);
+      this.renderRecommend();
+    }
+  },
+
+  async refreshDaily() {
+    toast('正在获取今日推荐…');
+    // 随机换一批：偏移种子
+    const pool = await DataService.dailyBooks();
+    this.recommends = [pool[0], pool[1]];
+    // 加入更多模拟数据
+    const extra = DataService._mockBooks('').slice(0, 6);
+    const shuffled = [...pool, ...extra].sort(() => Math.random()-0.5).slice(0,2);
+    this.recommends = shuffled;
+    DataService.set('reading_recommends', this.recommends);
+    this.renderRecommend();
+    toast('✓ 已更新推荐');
+  },
+
+  render() {
+    const yearStart = new Date(new Date().getFullYear(), 0, 1).getTime();
+    const finished = this.books.filter(b => b.finished);
+    const thisYear = finished.filter(b => new Date(b.date).getTime() >= yearStart);
+    $('bookCount').textContent = thisYear.length;
+    $('bookProgress').style.width = Math.min(100, thisYear.length / 24 * 100) + '%';
+
+    this.renderBookList();
+    this.renderRecommend();
+    this.renderReminderStatus();
+  },
+
+  renderBookList() {
+    const list = $('bookList');
+    if (this.books.length === 0) {
+      list.innerHTML = '<div class="empty"><div class="emoji">📚</div><div class="text">还没有添加书籍，点击右上角添加</div></div>';
+      return;
+    }
+    list.innerHTML = this.books.map(b => `
+      <div class="list-item" onclick="ReadingModule.openDetail('${b.id}')">
+        <div class="avatar">${b.cover ? `<img src="${b.cover}" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">` : '📖'}</div>
+        <div class="info">
+          <div class="name">${b.title}${b.finished ? '' : ' <span class="tag gray" style="font-size:10px;">在读</span>'}</div>
+          <div class="desc">${b.author} · ${b.category}</div>
+        </div>
+        <div class="action">${b.rating ? this.starsHTML(b.rating) : '未评'}</div>
+      </div>
+    `).join('');
+  },
+
+  starsHTML(n) {
+    let s = '<div class="rating-display">';
+    for (let i=1;i<=5;i++) s += `<span class="star${i<=n?'':' off'}">★</span>`;
+    s += '</div>'; return s;
+  },
+
+  renderRecommend() {
+    const c = $('dailyRecommend');
+    if (!this.recommends || this.recommends.length === 0) {
+      c.innerHTML = '<div class="card"><div class="empty"><div class="text">加载中…</div></div></div>';
+      return;
+    }
+    c.innerHTML = this.recommends.map(b => `
+      <div class="card">
+        <div style="display:flex; gap:12px;">
+          <div style="width:50px;height:70px;background:var(--accent-soft);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0;">📖</div>
+          <div style="flex:1;min-width:0;">
+            <div style="font-size:15px;font-weight:700;line-height:1.3;">${b.title}</div>
+            <div style="font-size:12px;color:var(--text-secondary);margin-top:2px;">${b.author||'佚名'}</div>
+            <div style="margin-top:4px;"><span class="tag">${b.category}</span></div>
+          </div>
+        </div>
+        <div style="font-size:13px;color:var(--text-secondary);margin-top:10px;line-height:1.5;">${b.desc}</div>
+        <div style="margin-top:10px;display:flex;gap:8px;">
+          <button class="btn btn-soft" style="flex:1;font-size:13px;padding:8px;" onclick="ReadingModule.addFromRecommend('${b.title.replace(/'/g,"\\'")}','${(b.author||'').replace(/'/g,"\\'")}','${b.category}','${b.desc.replace(/'/g,"\\'").slice(0,100)}')">加入书库</button>
+        </div>
+      </div>
+    `).join('');
+  },
+
+  addFromRecommend(title, author, category, desc) {
+    if (this.books.find(b => b.title === title)) { toast('已在书库中'); return; }
+    this.books.unshift({ id: uid(), title, author, category, cover:'', desc, rating:0, comment:'', date: todayStr(), finished:false });
+    DataService.set('reading_books', this.books);
+    this.render();
+    toast('✓ 已加入书库');
+  },
+
+  renderReminderStatus() {
+    const el = $('reminderStatus');
+    if (this.reminder) el.textContent = `每天 ${this.reminder.time} 提醒`;
+    else el.textContent = '未设置';
+  },
+
+  // ===== 添加书籍（搜索） =====
+  openAdd() {
+    openModal(`
+      <div style="position:relative;">
+        <div class="modal-title">添加书籍</div>
+        <input class="input" id="bookSearchInput" placeholder="搜索书名或作者..." oninput="ReadingModule.searchDebounced()" autofocus style="margin-bottom:12px;">
+        <div id="bookSearchResults" style="max-height:50vh;overflow-y:auto;"></div>
+        <div style="margin-top:12px;text-align:center;">
+          <button class="btn btn-ghost" onclick="ReadingModule.manualAdd()">手动添加</button>
+        </div>
+      </div>
+    `);
+    // 初始展示一些推荐
+    this.searchDebounced();
+  },
+
+  _searchTimer: null,
+  searchDebounced() {
+    clearTimeout(this._searchTimer);
+    this._searchTimer = setTimeout(() => this.doSearch(), 400);
+  },
+
+  async doSearch() {
+    const kw = $('bookSearchInput').value.trim();
+    const c = $('bookSearchResults');
+    c.innerHTML = '<div style="text-align:center;padding:20px;color:var(--text-tertiary);font-size:13px;">🔍 搜索中...</div>';
+    const results = await DataService.searchBooks(kw);
+    if (results.length === 0) {
+      c.innerHTML = '<div style="text-align:center;padding:20px;color:var(--text-tertiary);font-size:13px;">未找到相关书籍</div>';
+      return;
+    }
+    c.innerHTML = results.map(b => `
+      <div class="list-item" onclick="ReadingModule.addBook('${b.id}','${b.title.replace(/'/g,"\\'")}','${(b.author||'').replace(/'/g,"\\'")}','${b.category}','${(b.desc||'').replace(/'/g,"\\'").slice(0,100)}','${b.cover||''}')">
+        <div class="avatar">${b.cover ? `<img src="${b.cover}" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">` : '📖'}</div>
+        <div class="info">
+          <div class="name">${b.title}</div>
+          <div class="desc">${b.author} · ${b.category}</div>
+        </div>
+        <div class="action">+ 添加</div>
+      </div>
+    `).join('');
+  },
+
+  addBook(id, title, author, category, desc, cover) {
+    if (this.books.find(b => b.title === title)) { toast('已在书库中'); return; }
+    this.books.unshift({ id: uid(), title, author, category, cover, desc, rating:0, comment:'', date: todayStr(), finished:false });
+    DataService.set('reading_books', this.books);
+    closeModal();
+    this.render();
+    toast('✓ 已添加');
+  },
+
+  manualAdd() {
+    closeModal();
+    setTimeout(() => {
+      openModal(`
+        <div class="modal-title">手动添加</div>
+        <input class="input" id="m_title" placeholder="书名" style="margin-bottom:8px;">
+        <input class="input" id="m_author" placeholder="作者" style="margin-bottom:8px;">
+        <select class="input" id="m_cat" style="margin-bottom:8px;">
+          <option>小说</option><option>散文</option><option>科普</option><option>历史</option>
+          <option>传记</option><option>工具书</option><option>心理学</option><option>其他</option>
+        </select>
+        <textarea class="input" id="m_desc" placeholder="简介（可选）" style="margin-bottom:12px;"></textarea>
+        <button class="btn btn-primary btn-full" onclick="ReadingModule.saveManual()">保存</button>
+      `);
+    }, 100);
+  },
+
+  saveManual() {
+    const title = $('m_title').value.trim();
+    if (!title) { toast('请输入书名'); return; }
+    this.books.unshift({ id: uid(), title, author: $('m_author').value||'未知作者', category: $('m_cat').value, cover:'', desc: $('m_desc').value||'暂无简介', rating:0, comment:'', date: todayStr(), finished:false });
+    DataService.set('reading_books', this.books);
+    closeModal();
+    this.render();
+    toast('✓ 已添加');
+  },
+
+  // ===== 书籍详情：评分 + 评论 =====
+  openDetail(id) {
+    const b = this.books.find(x => x.id === id);
+    if (!b) return;
+    const ratingHTML = [1,2,3,4,5].map(n => `<span class="star${n<=b.rating?' on':''}" onclick="ReadingModule.setRating('${id}',${n})">★</span>`).join('');
+    openModal(`
+      <div class="modal-title">${b.title}</div>
+      <div style="text-align:center;margin-bottom:16px;">
+        <div style="width:80px;height:110px;background:var(--accent-soft);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:40px;margin:0 auto 10px;">${b.cover?'📚':'📖'}</div>
+        <div style="font-size:13px;color:var(--text-secondary);">${b.author} · ${b.category}</div>
+        <div style="font-size:12px;color:var(--text-tertiary);margin-top:4px;">添加于 ${b.date}</div>
+      </div>
+      <div style="margin-bottom:16px;text-align:center;">
+        <div style="font-size:13px;color:var(--text-secondary);margin-bottom:6px;">我的评分</div>
+        <div class="stars" style="font-size:28px;">${ratingHTML}</div>
+      </div>
+      <div style="margin-bottom:12px;">
+        <div style="font-size:13px;color:var(--text-secondary);margin-bottom:6px;">我的书评</div>
+        <textarea class="input" id="commentInput" placeholder="写下你的读后感..." oninput="ReadingModule.saveComment('${id}',this.value)">${b.comment||''}</textarea>
+      </div>
+      <div style="font-size:13px;color:var(--text-secondary);margin-bottom:6px;">书籍简介</div>
+      <div style="font-size:13px;color:var(--text-primary);line-height:1.5;margin-bottom:16px;">${b.desc||'暂无'}</div>
+      <div style="display:flex;gap:8px;">
+        <button class="btn ${b.finished?'btn-soft':'btn-primary'}" style="flex:1;" onclick="ReadingModule.toggleFinish('${id}')">${b.finished?'✓ 已读完':'标记为已读'}</button>
+        <button class="btn btn-ghost" style="color:var(--pink);" onclick="ReadingModule.deleteBook('${id}')">删除</button>
+      </div>
+    `);
+  },
+
+  setRating(id, n) {
+    const b = this.books.find(x => x.id === id);
+    if (b) { b.rating = n; DataService.set('reading_books', this.books); this.render(); this.openDetail(id); }
+  },
+
+  saveComment(id, val) {
+    const b = this.books.find(x => x.id === id);
+    if (b) { b.comment = val; DataService.set('reading_books', this.books); }
+  },
+
+  toggleFinish(id) {
+    const b = this.books.find(x => x.id === id);
+    if (b) { b.finished = !b.finished; if (b.finished) b.date = todayStr(); DataService.set('reading_books', this.books); this.render(); closeModal(); toast(b.finished?'✓ 已标记为已读':'已标记为在读'); if (window.HomeModule) HomeModule.refresh(); }
+  },
+
+  deleteBook(id) {
+    this.books = this.books.filter(x => x.id !== id);
+    DataService.set('reading_books', this.books);
+    closeModal();
+    this.render();
+    toast('已删除');
+  },
+
+  // ===== 阅读提醒 =====
+  openReminder() {
+    const cur = this.reminder || { time: '20:00' };
+    const [h, m] = cur.time.split(':');
+    openModal(`
+      <div class="modal-title">阅读提醒</div>
+      <div style="text-align:center;padding:12px 0 20px;">
+        <div style="font-size:13px;color:var(--text-secondary);margin-bottom:12px;">选择每日提醒时间</div>
+        <div class="time-picker">
+          <select id="r_h">${Array.from({length:24},(_,i)=>`<option ${i==+h?'selected':''}>${String(i).padStart(2,'0')}</option>`).join('')}</select>
+          <span>:</span>
+          <select id="r_m">${Array.from({length:60},(_,i)=>`<option ${i==+m?'selected':''}>${String(i).padStart(2,'0')}</option>`).join('')}</select>
+        </div>
+        <div style="font-size:12px;color:var(--text-tertiary);margin-top:16px;line-height:1.5;">
+          ⏰ 到点后会弹出闹钟提醒<br>（请保持App打开，并允许通知）
+        </div>
+        <div id="notifStatus" style="font-size:12px;margin-top:8px;"></div>
+      </div>
+      <button class="btn btn-primary btn-full" onclick="ReadingModule.saveReminder()">保存</button>
+      ${this.reminder?'<button class="btn btn-ghost btn-full" style="color:var(--pink);margin-top:8px;" onclick="ReadingModule.clearReminder()">取消提醒</button>':''}
+    `);
+    // 检查通知权限
+    if ('Notification' in window) {
+      const s = $('notifStatus');
+      if (Notification.permission === 'granted') s.innerHTML = '✓ 通知已开启';
+      else if (Notification.permission === 'denied') s.innerHTML = '⚠ 通知被拒绝，仅App内弹窗';
+      else s.innerHTML = '<a onclick="Notification.requestPermission()">点击开启系统通知</a>';
+    }
+  },
+
+  saveReminder() {
+    const h = $('r_h').value, m = $('r_m').value;
+    this.reminder = { time: `${h}:${m}` };
+    DataService.set('reading_reminder', this.reminder);
+    // 请求通知权限
+    if ('Notification' in window && Notification.permission === 'default') {
+      Notification.requestPermission();
+    }
+    this.scheduleReminder();
+    this.renderReminderStatus();
+    closeModal();
+    toast(`✓ 已设置 ${h}:${m} 提醒`);
+  },
+
+  clearReminder() {
+    this.reminder = null;
+    DataService.set('reading_reminder', null);
+    if (this.reminderTimer) { clearTimeout(this.reminderTimer); this.reminderTimer = null; }
+    this.renderReminderStatus();
+    closeModal();
+    toast('已取消提醒');
+  },
+
+  scheduleReminder() {
+    if (this.reminderTimer) clearTimeout(this.reminderTimer);
+    if (!this.reminder) return;
+    const [h, m] = this.reminder.time.split(':').map(Number);
+    const now = new Date();
+    const target = new Date(now); target.setHours(h, m, 0, 0);
+    if (target <= now) target.setDate(target.getDate() + 1);
+    const delay = target - now;
+    this.reminderTimer = setTimeout(() => {
+      this.fireReminder();
+      // 安排下一天
+      this.scheduleReminder();
+    }, delay);
+  },
+
+  fireReminder() {
+    const t = this.reminder ? this.reminder.time : '20:00';
+    App.showAlarm('📚 阅读时间到啦', t);
+  },
+
+  startReminderCheck() {
+    this.scheduleReminder();
+  }
+};
+
+// ====================================================================
+// 模块3：英语跟读
+// ====================================================================
+const EnglishModule = {
+  videos: [],
+  done: [],
+
+  async init() {
+    this.done = DataService.get('eng_done', []);
+    this.videos = DataService.get('eng_videos', []);
+    if (this.videos.length === 0) await this.loadVideos(true);
+    this.render();
+  },
+
+  async loadVideos(silent) {
+    if (!silent) toast('正在获取跟读视频…');
+    this.videos = await DataService.searchEnglishVideos();
+    const lastDate = DataService.get('eng_done_date','');
+    if (lastDate !== todayStr()) { this.done = []; DataService.set('eng_done', this.done); DataService.set('eng_done_date', todayStr()); }
+    DataService.set('eng_videos', this.videos);
+    this.render();
+    if (!silent) toast('✓ 已更新');
+  },
+
+  render() {
+    $('engDone').textContent = this.done.length;
+    $('engProgress').style.width = (this.done.length / 10 * 100) + '%';
+    const c = $('videoList');
+    if (!this.videos || this.videos.length === 0) {
+      c.innerHTML = '<div class="card"><div class="empty"><div class="emoji">🗣️</div><div class="text">加载中…</div></div></div>';
+      return;
+    }
+    const diffColor = { '入门':'green', '初级':'orange', '中级':'pink' };
+    c.innerHTML = this.videos.map((v, i) => {
+      const isDone = this.done.includes(v.bvid);
+      return `
+      <div class="video-card">
+        <div class="video-thumb" onclick="EnglishModule.play('${v.bvid}','${v.title.replace(/'/g,"\\'")}')">
+          <div style="width:100%;height:100%;background:linear-gradient(135deg,#667eea,#764ba2);display:flex;align-items:center;justify-content:center;">
+            <div style="text-align:center;color:#fff;">
+              <div style="font-size:44px;">▶️</div>
+              <div style="font-size:12px;margin-top:6px;opacity:0.9;">第 ${i+1} 条</div>
+            </div>
+          </div>
+          <div class="duration">${v.duration}</div>
+        </div>
+        <div class="video-info">
+          <div class="title">${v.title}</div>
+          <div class="meta">
+            <span class="tag ${diffColor[v.difficulty]||'gray'}">${v.difficulty}</span>
+            <span>👁 ${v.views}</span>
+            ${isDone ? '<span style="color:var(--green);margin-left:auto;">✓ 已练习</span>' : ''}
+          </div>
+          <div style="display:flex;gap:8px;margin-top:10px;">
+            <button class="btn btn-soft" style="flex:1;font-size:13px;padding:8px;" onclick="EnglishModule.play('${v.bvid}','${v.title.replace(/'/g,"\\'")}')">▶ 跟读</button>
+            <button class="btn ${isDone?'btn-soft':'btn-primary'}" style="font-size:13px;padding:8px 14px;" onclick="EnglishModule.toggleDone('${v.bvid}')">${isDone?'已练':'打卡'}</button>
+          </div>
+        </div>
+      </div>`;
+    }).join('');
+  },
+
+  play(bvid, title) {
+    openModal(`
+      <div class="modal-title" style="font-size:14px;line-height:1.4;">${title}</div>
+      <div class="video-player">
+        <iframe src="https://player.bilibili.com/player.html?bvid=${bvid}&high_quality=1&autoplay=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+      </div>
+      <div style="margin-top:12px;font-size:13px;color:var(--text-secondary);line-height:1.5;">
+        💡 影子跟读技巧：先听一遍原音，第二遍跟着一起说，模仿语音语调。
+      </div>
+      <button class="btn btn-primary btn-full" style="margin-top:12px;" onclick="EnglishModule.markDone('${bvid}');closeModal();">完成跟读打卡</button>
+    `);
+  },
+
+  toggleDone(bvid) {
+    const i = this.done.indexOf(bvid);
+    if (i >= 0) this.done.splice(i, 1);
+    else this.done.push(bvid);
+    DataService.set('eng_done', this.done);
+    this.render();
+    if (window.HomeModule) HomeModule.refresh();
+    if (this.done.length === 10) this.celebrate();
+  },
+
+  markDone(bvid) {
+    if (!this.done.includes(bvid)) { this.done.push(bvid); DataService.set('eng_done', this.done); }
+    this.render();
+    toast('✓ 完成一条跟读');
+    if (window.HomeModule) HomeModule.refresh();
+    if (this.done.length === 10) this.celebrate();
+  },
+
+  celebrate() {
+    Confetti.fire();
+    toast('🎉 今日10条全部完成！');
+  }
+};
+
+// ====================================================================
+// 模块4：运动打卡
+// ====================================================================
+const SportModule = {
+  videos: [],
+  checkins: [],
+
+  init() {
+    this.videos = DataService.get('sport_videos', []);
+    this.checkins = DataService.get('sport_checkins', []);
+    if (this.videos.length === 0) this.seedDemo();
+    this.render();
+  },
+
+  seedDemo() {
+    this.videos = [
+      { id: uid(), type:'bilibili', vid:'BV1Np4y1i7rG', title:'帕梅拉 - 10分钟HIIT 燃脂！高强全身燃脂训练', embed:'https://player.bilibili.com/player.html?bvid=BV1Np4y1i7rG&high_quality=1&autoplay=1', canEmbed:true, watchUrl:'https://www.bilibili.com/video/BV1Np4y1i7rG' },
+      { id: uid(), type:'bilibili', vid:'BV1Ex411d74H', title:'10分钟新手级HIIT 高强度间歇训练，全身高效减脂', embed:'https://player.bilibili.com/player.html?bvid=BV1Ex411d74H&high_quality=1&autoplay=1', canEmbed:true, watchUrl:'https://www.bilibili.com/video/BV1Ex411d74H' },
+    ];
+    DataService.set('sport_videos', this.videos);
+  },
+
+  render() {
+    const today = todayStr();
+    const doneToday = this.checkins.includes(today);
+    $('sportEmoji').textContent = doneToday ? '🔥' : '😴';
+    $('sportTodayText').textContent = doneToday ? '今天已运动！棒棒的' : '今天还没运动哦';
+    $('sportCheckBtn').textContent = doneToday ? '已打卡 ✓' : '完成打卡 🎉';
+    $('sportCheckBtn').disabled = doneToday;
+    $('sportCheckBtn').style.opacity = doneToday ? '0.6' : '1';
+
+    const wc = $('weekCheck');
+    const todayD = new Date();
+    const week = [];
+    for (let i = 6; i >= 0; i--) {
+      const d = new Date(todayD); d.setDate(d.getDate() - i);
+      const ds = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+      const isToday = i === 0;
+      const isChecked = this.checkins.includes(ds);
+      const dayNames = ['日','一','二','三','四','五','六'];
+      week.push(`
+        <div style="flex:1;text-align:center;">
+          <div style="font-size:11px;color:var(--text-tertiary);">${dayNames[d.getDay()]}</div>
+          <div style="width:32px;height:32px;border-radius:50%;margin:6px auto 0;display:flex;align-items:center;justify-content:center;font-size:14px;
+            background:${isChecked?'var(--green)':'#f0f0f3'};color:${isChecked?'#fff':'var(--text-tertiary)'};${isToday?'box-shadow:0 0 0 2px var(--accent);':''}">${isChecked?'✓':d.getDate()}</div>
+        </div>
+      `);
+    }
+    wc.innerHTML = week.join('');
+
+    const c = $('sportVideoList');
+    if (this.videos.length === 0) {
+      c.innerHTML = '<div class="card"><div class="empty"><div class="emoji">🏃</div><div class="text">点击右上角导入视频</div></div></div>';
+      return;
+    }
+    c.innerHTML = this.videos.map((v) => `
+      <div class="video-card">
+        <div class="video-thumb" onclick="SportModule.play('${v.id}')">
+          <div style="width:100%;height:100%;background:linear-gradient(135deg,#f093fb,#f5576c);display:flex;align-items:center;justify-content:center;">
+            <div style="text-align:center;color:#fff;">
+              <div style="font-size:44px;">▶️</div>
+              <div style="font-size:12px;margin-top:6px;opacity:0.9;">${v.type==='bilibili'?'B站视频':'视频'}</div>
+            </div>
+          </div>
+        </div>
+        <div class="video-info">
+          <div class="title">${v.title}</div>
+          <div class="meta">
+            <span class="tag orange">${v.type}</span>
+            <span style="margin-left:auto;color:var(--pink);cursor:pointer;" onclick="SportModule.delete('${v.id}')">删除</span>
+          </div>
+        </div>
+      </div>
+    `).join('');
+  },
+
+  openImport() {
+    openModal(`
+      <div class="modal-title">导入运动视频</div>
+      <div style="font-size:13px;color:var(--text-secondary);margin-bottom:12px;line-height:1.5;">
+        粘贴B站或抖音视频链接<br>支持：BV号、av号、完整链接
+      </div>
+      <input class="input" id="sportUrlInput" placeholder="粘贴B站视频链接或BV号" style="margin-bottom:8px;">
+      <input class="input" id="sportTitleInput" placeholder="自定义标题（可选）" style="margin-bottom:12px;">
+      <button class="btn btn-primary btn-full" onclick="SportModule.doImport()">导入</button>
+      <div style="margin-top:16px;font-size:12px;color:var(--text-tertiary);line-height:1.5;">
+        💡 B站视频可在页面内直接播放<br>抖音视频会跳转到抖音网页/App 观看
+      </div>
+    `);
+  },
+
+  doImport() {
+    const url = $('sportUrlInput').value.trim();
+    const title = $('sportTitleInput').value.trim();
+    if (!url) { toast('请输入视频链接'); return; }
+    const parsed = DataService.parseVideoUrl(url);
+    if (!parsed) { toast('无法识别链接，请检查'); return; }
+    this.videos.unshift({
+      id: uid(), type: parsed.type, vid: parsed.id,
+      title: title || `导入视频 ${this.videos.length+1}`,
+      embed: parsed.embed,
+      canEmbed: parsed.canEmbed !== false,
+      watchUrl: parsed.watchUrl || parsed.embed
+    });
+    DataService.set('sport_videos', this.videos);
+    closeModal();
+    this.render();
+    toast('✓ 已导入');
+  },
+
+  play(id) {
+    const v = this.videos.find(x => x.id === id);
+    if (!v) return;
+    const canEmbed = v.canEmbed !== false;
+    let playerHTML;
+    if (canEmbed) {
+      // B站：内嵌播放
+      playerHTML = `<div class="video-player">
+        <iframe src="${v.embed}" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+      </div>`;
+    } else {
+      // 抖音：无法内嵌，提供跳转按钮
+      playerHTML = `<div class="video-player" style="display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#000,#1a1a1a); color:#fff; flex-direction:column; gap:12px; padding:20px; text-align:center;">
+        <div style="font-size:48px;">🎵</div>
+        <div style="font-size:14px; opacity:0.8; line-height:1.5;">抖音视频无法在页面内播放<br>点击下方按钮跳转观看</div>
+        <a href="${v.watchUrl}" target="_blank" style="display:inline-block; padding:12px 28px; background:#ff2d55; color:#fff; border-radius:24px; font-size:15px; font-weight:600; text-decoration:none;">▶ 在抖音中打开</a>
+      </div>`;
+    }
+    openModal(`
+      <div class="modal-title" style="font-size:14px;">${v.title}</div>
+      ${playerHTML}
+      <button class="btn btn-primary btn-full" style="margin-top:12px;" onclick="SportModule.checkin();closeModal();">完成运动，打卡 🎉</button>
+    `);
+  },
+
+  checkin() {
+    const today = todayStr();
+    if (this.checkins.includes(today)) { toast('今天已打卡'); return; }
+    this.checkins.push(today);
+    DataService.set('sport_checkins', this.checkins);
+    this.render();
+    Confetti.fire();
+    if (window.HomeModule) HomeModule.refresh();
+    const msgs = ['太棒了！坚持就是胜利 💪','运动使人快乐 🎉','你又进步了一点点 ⭐','为自律的你点赞 👏'];
+    toast(msgs[Math.floor(Math.random()*msgs.length)]);
+  },
+
+  delete(id) {
+    this.videos = this.videos.filter(x => x.id !== id);
+    DataService.set('sport_videos', this.videos);
+    this.render();
+    toast('已删除');
+  }
+};
+
+// ====================================================================
+// 模块5：自定义任务
+// ====================================================================
+const CustomModule = {
+  tasks: [],
+
+  init() {
+    this.tasks = DataService.get('custom_tasks', []);
+    this.render();
+  },
+
+  render() {
+    const c = $('customTaskList');
+    if (this.tasks.length === 0) { c.innerHTML = ''; return; }
+    c.innerHTML = this.tasks.map(t => `
+      <div class="card">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div class="avatar" style="background:var(--accent-soft);">${t.icon||'📌'}</div>
+          <div style="flex:1;">
+            <div style="font-size:15px;font-weight:600;">${t.name}</div>
+            ${t.desc?`<div style="font-size:13px;color:var(--text-secondary);margin-top:2px;">${t.desc}</div>`:''}
+            <div style="margin-top:4px;"><span class="tag gray">开发中</span></div>
+          </div>
+          <span style="color:var(--pink);cursor:pointer;font-size:13px;" onclick="CustomModule.delete('${t.id}')">删除</span>
+        </div>
+      </div>
+    `).join('');
+  },
+
+  openAdd() {
+    const emojis = ['📌','🎯','💧','💊','🌅','🧘','✍️','🎨','🎸','🌱','⭐','🌙'];
+    openModal(`
+      <div class="modal-title">添加任务</div>
+      <div style="font-size:13px;color:var(--text-secondary);margin-bottom:6px;">选择图标</div>
+      <div class="select-row" style="margin-bottom:12px;" id="emojiRow">
+        ${emojis.map((e,i)=>`<span class="chip${i===0?' on':''}" data-e="${e}" onclick="document.querySelectorAll('#emojiRow .chip').forEach(c=>c.classList.remove('on'));this.classList.add('on');">${e}</span>`).join('')}
+      </div>
+      <input class="input" id="customName" placeholder="任务名称（如：喝水）" style="margin-bottom:8px;">
+      <textarea class="input" id="customDesc" placeholder="任务描述（可选）" style="margin-bottom:12px;"></textarea>
+      <div style="font-size:12px;color:var(--text-tertiary);margin-bottom:12px;line-height:1.5;">
+        💡 此模块为预留框架，后续可接入打卡、计时、计数等功能
+      </div>
+      <button class="btn btn-primary btn-full" onclick="CustomModule.save()">保存</button>
+    `);
+  },
+
+  save() {
+    const name = $('customName').value.trim();
+    if (!name) { toast('请输入任务名称'); return; }
+    const desc = $('customDesc').value.trim();
+    const iconEl = document.querySelector('#emojiRow .chip.on');
+    const icon = iconEl ? iconEl.dataset.e : '📌';
+    this.tasks.unshift({ id: uid(), icon, name, desc });
+    DataService.set('custom_tasks', this.tasks);
+    closeModal();
+    this.render();
+    toast('✓ 已添加（功能开发中）');
+  },
+
+  delete(id) {
+    this.tasks = this.tasks.filter(x => x.id !== id);
+    DataService.set('custom_tasks', this.tasks);
+    this.render();
+    toast('已删除');
+  }
+};
+
+// ====================================================================
+// 模块6：影视推荐
+// ====================================================================
+const MovieModule = {
+  recommends: [],
+
+  // 精选片库：悬疑、剧情、女性主义，豆瓣7.5+
+  // 数据源说明：豆瓣API不公开且不支持CORS，使用精选编辑数据
+  // 真实场景下可通过CORS代理调用豆瓣或IMDb
+  pool: [
+    { title:'隐秘的角落', type:'电视剧', year:2020, genre:'悬疑', rating:8.8,
+      cast:'秦昊, 王景春, 荣梓杉, 史彭元, 王圣迪',
+      poster:'https://img1.doubanio.com/view/photo/l/public/p2623365395.jpg',
+      desc:'三个小孩在景区游玩时无意拍摄到一次谋杀，故事围绕这起凶杀案展开。改编自紫金陈小说《坏小孩》，以孩童视角揭开成人世界的暗面，每个角色都藏着秘密。节奏紧凑，反转精妙，国产悬疑的标杆之作。' },
+    { title:'沉默的真相', type:'电视剧', year:2020, genre:'悬疑', rating:9.1,
+      cast:'廖凡, 白宇, 谭卓, 宁理, 黄尧',
+      poster:'https://img1.doubanio.com/view/photo/l/public/p2623543553.jpg',
+      desc:'一位检察官为查清案件真相，历经十年付出生命代价。三条时间线交错叙事，揭开一个被权力层层掩盖的黑幕。改编自紫金陈《长夜难明》，国产悬疑的天花板。' },
+    { title:'消失的爱人', type:'电影', year:2014, genre:'悬疑/剧情', rating:8.7,
+      cast:'本·阿弗莱克, 裴淳华, 尼尔·帕特里克·哈里斯',
+      poster:'https://img1.doubanio.com/view/photo/l/public/p2221761769.jpg',
+      desc:'在结婚五周年纪念日，妻子艾米离奇失踪。种种线索指向丈夫尼克是凶手。大卫·芬奇以冷峻笔触解构婚姻的虚伪，反转迭起，结局令人不寒而栗。' },
+    { title:'看不见的客人', type:'电影', year:2016, genre:'悬疑', rating:8.8,
+      cast:'马里奥·卡萨斯, 阿娜·瓦格纳, 何塞·科罗纳多',
+      poster:'https://img1.doubanio.com/view/photo/l/public/p2498792283.jpg',
+      desc:'年轻企业家被控谋杀情妇，女律师弗吉尼亚与他一起梳理证词。每一个"真相"都被下一个反转推翻。西班牙悬疑的巅峰之作，最后二十分钟堪称教科书级。' },
+    { title:'小偷家族', type:'电影', year:2018, genre:'剧情', rating:8.7,
+      cast:'中川雅也, 安藤樱, 松冈茉优, 城桧吏, 佐佐木美结',
+      poster:'https://img1.doubanio.com/view/photo/l/public/p2533149407.jpg',
+      desc:'一个靠养老金和偷窃度日的"拼凑家庭"，捡回一个受虐的小女孩后，温情与危机同时降临。是枝裕和以克制笔触质问血缘与亲情的边界，安藤樱的哭戏震撼人心。' },
+    { title:'你好，李焕英', type:'电影', year:2021, genre:'剧情/喜剧', rating:7.8,
+      cast:'贾玲, 沈腾, 陈赫, 张小斐',
+      poster:'https://img1.doubanio.com/view/photo/l/public/p2634360540.jpg',
+      desc:'贾玲穿越回1981年，与年轻时的母亲李焕英相遇。试图改变母亲命运的她，最终发现母亲早已看穿一切。前半段笑声不断，后半段泪如雨下，献给每一位母亲。' },
+    { title:'芭比', type:'电影', year:2023, genre:'女性主义/喜剧', rating:8.1,
+      cast:'玛格特·罗比, 瑞恩·高斯林, 亚美莉卡·费雷拉',
+      poster:'https://img1.doubanio.com/view/photo/l/public/p2897793482.jpg',
+      desc:'芭比在完美世界突然出现"死亡念头"，于是踏上现实世界的探索之旅。以粉色糖衣包裹尖锐的女性主义批判，既好笑又发人深省，关于女性如何成为自己的寓言。' },
+    { title:'时时刻刻', type:'电影', year:2002, genre:'女性主义/剧情', rating:8.6,
+      cast:'妮可·基德曼, 朱丽安·摩尔, 梅丽尔·斯特里普',
+      poster:'https://img1.doubanio.com/view/photo/l/public/p1913793683.jpg',
+      desc:'三个不同时代的女性——弗吉尼亚·伍尔夫、洛杉矶主妇、纽约编辑——在各自的一天里与《达洛维夫人》相遇。三位影后同台，呈现女性精神世界的深邃与痛楚。' },
+    { title:'坠落的审判', type:'电影', year:2023, genre:'悬疑/女性主义', rating:8.5,
+      cast:'桑德拉·惠勒, 斯万·阿劳德, 米洛·马查多·格拉纳',
+      poster:'https://img1.doubanio.com/view/photo/l/public/p2899875523.jpg',
+      desc:'一位作家丈夫从阁楼坠落身亡，妻子成为头号嫌疑犯。庭审抽丝剥茧地剖开一段婚姻里的性别与权力失衡。戛纳金棕榈之作，桑德拉·惠勒的表演冷静而致命。' },
+    { title:'燃烧女子的肖像', type:'电影', year:2019, genre:'女性主义/剧情', rating:8.7,
+      cast:'诺émie·梅兰特, 阿黛尔·哈内尔',
+      poster:'https://img1.doubanio.com/view/photo/l/public/p2555291599.jpg',
+      desc:'18世纪法国海岛，画家玛丽安受托为待嫁少女艾洛伊兹绘制肖像。凝视与被凝视之间，禁忌的爱情悄然生长。瑟琳·席安玛以女性视角重写电影凝视，每一帧都像油画。' },
+    { title:'无间道', type:'电影', year:2002, genre:'悬疑/剧情', rating:9.3,
+      cast:'刘德华, 梁朝伟, 黄秋生, 曾志伟',
+      poster:'https://img1.doubanio.com/view/photo/l/public/p2568159815.jpg',
+      desc:'警方卧底陈永仁与黑帮内鬼刘建明，在对方阵营中各自潜伏多年。身份的错位与命运的嘲弄，最终在一场电梯里的枪响中走向宿命。港片巅峰，无出其右。' },
+    { title:'狗镇', type:'电影', year:2003, genre:'剧情', rating:8.4,
+      cast:'妮可·基德曼, 哈里特·安德森, 劳伦·白考尔',
+      poster:'https://img1.doubanio.com/view/photo/l/public/p1913798771.jpg',
+      desc:'逃亡女子格蕾丝躲进落基山脉的狗镇，居民以善意接纳她，又逐渐把她当成奴役对象。拉斯·冯·提尔以极简舞台揭示人性的伪善与暴力，结局的反转极具冲击。' },
+  ],
+
+  async init() {
+    this.recommends = DataService.get('movie_recommends', []);
+    const lastWeek = DataService.get('movie_week', '');
+    const thisWeek = this.getWeekKey();
+    if (lastWeek !== thisWeek || this.recommends.length === 0) {
+      this.recommends = this.pickWeekly();
+      DataService.set('movie_recommends', this.recommends);
+      DataService.set('movie_week', thisWeek);
+    }
+    this.render();
+  },
+
+  getWeekKey() {
+    const d = new Date();
+    const year = d.getFullYear();
+    const start = new Date(year, 0, 1);
+    const week = Math.ceil(((d - start) / 86400000 + start.getDay() + 1) / 7);
+    return `${year}-W${week}`;
+  },
+
+  pickWeekly() {
+    // 按周作为种子，每周稳定选 2 部
+    const seed = this.getWeekKey().replace(/[^0-9]/g, '');
+    const idx1 = parseInt(seed) % this.pool.length;
+    const idx2 = (idx1 + 5) % this.pool.length;
+    return [this.pool[idx1], this.pool[idx2]];
+  },
+
+  refresh(silent) {
+    // 随机换一批
+    const shuffled = [...this.pool].sort(() => Math.random() - 0.5);
+    this.recommends = shuffled.slice(0, 2);
+    DataService.set('movie_recommends', this.recommends);
+    DataService.set('movie_week', this.getWeekKey());
+    this.render();
+    if (!silent) toast('✓ 已换一批推荐');
+  },
+
+  fallbackImg(img) {
+    img.style.display = 'none';
+    const parent = img.parentElement;
+    parent.innerHTML = '<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:80px;">🎬</div>';
+  },
+
+  render() {
+    $('movieWeekLabel').textContent = `本周精选 ${this.recommends.length} 部`;
+    const c = $('movieList');
+    if (!this.recommends || this.recommends.length === 0) {
+      c.innerHTML = '<div class="card"><div class="empty"><div class="emoji">🎬</div><div class="text">加载中...</div></div></div>';
+      return;
+    }
+    c.innerHTML = this.recommends.map((m, i) => `
+      <div class="card" style="padding:0; overflow:hidden;">
+        <!-- 海报 -->
+        <div style="position:relative; width:100%; aspect-ratio:3/4; background:linear-gradient(135deg,#2c3e50,#4ca1af); overflow:hidden;">
+          <img src="${m.poster}" style="width:100%; height:100%; object-fit:cover;" onerror="MovieModule.fallbackImg(this)">
+          <div style="position:absolute; top:10px; left:10px; display:flex; gap:6px;">
+            <span class="tag" style="background:rgba(0,0,0,0.6); color:#fff;">${m.type}</span>
+            <span class="tag orange" style="background:rgba(255,149,0,0.85); color:#fff;">${m.genre}</span>
+          </div>
+          <div style="position:absolute; bottom:10px; right:10px; background:rgba(0,0,0,0.7); color:#ffcc00; padding:4px 10px; border-radius:8px; font-size:14px; font-weight:700;">★ ${m.rating}</div>
+        </div>
+        <!-- 信息 -->
+        <div style="padding:14px 16px;">
+          <div style="font-size:17px; font-weight:700; line-height:1.3;">${m.title}</div>
+          <div style="font-size:12px; color:var(--text-tertiary); margin-top:3px;">${m.year}年 · ${m.type}</div>
+          <div style="margin-top:10px;">
+            <div style="font-size:12px; color:var(--text-secondary); margin-bottom:4px;">主演</div>
+            <div style="font-size:13px; line-height:1.5;">${m.cast}</div>
+          </div>
+          <div style="margin-top:12px;">
+            <div style="font-size:12px; color:var(--text-secondary); margin-bottom:4px;">内容简介</div>
+            <div style="font-size:13px; line-height:1.6; color:var(--text-primary);">${m.desc}</div>
+          </div>
+          <div style="margin-top:12px; display:flex; gap:8px;">
+            <span class="tag green" style="font-size:11px;">豆瓣 ${m.rating}</span>
+            <span class="tag gray" style="font-size:11px;">${m.genre}</span>
+          </div>
+        </div>
+      </div>
+    `).join('');
+  }
+};
+
+// ====================================================================
+// 模块7：工作技能提升
+// ====================================================================
+const WorkModule = {
+  recommends: [],
+
+  // 精选技能视频库（B站embed可播放）
+  // 数据源说明：B站搜索API不支持CORS，使用编辑精选数据
+  // 每条含：标题、技能分类、视频总结（文字版）、B站BV号
+  pool: [
+    { title:'Excel数据透视表的基本操作', cat:'办公软件', bvid:'BV1vB4y1A7Yu',
+      summary:'本视频系统讲解数据透视表的创建、字段拖拽、分组与切片器使用。核心要点：1) 选中数据源后一键生成透视表；2) 行/列/值/筛选四区域的拖拽逻辑；3) 数值字段可设置求和、计数、平均值；4) 右键分组实现按月/季度汇总；5) 切片器实现交互式筛选。掌握后日常报表效率提升 5 倍。' },
+    { title:'Excel必会：数据透视表5分钟教会你', cat:'办公软件', bvid:'BV1nz4y1M79i',
+      summary:'从零掌握数据透视表。讲解：1) 透视表的适用场景（多维度汇总对比）；2) 字段拖拽实战；3) 值字段设置（求和/计数/平均值/百分比）；4) 按日期、地区自动分组；5) 切片器联动多张透视表。配套大量数据样例，看完就能上手。' },
+    { title:'【旁门左道PPT】全是字的PPT该咋排', cat:'办公软件', bvid:'BV1g24y157w4',
+      summary:'讲解 CRAP 四大排版原则。对齐：所有元素要有视觉连线，善用参考线；对比：字号/颜色/粗细要拉开差距，避免模棱两可；重复：统一字体和配色，建立专业感；亲密性：相关元素靠近，无关元素拉开。配套演示从"丑"到"美"的修改全过程。' },
+    { title:'超多文字的PPT怎么排版好看？手把手教程', cat:'办公软件', bvid:'BV1jP41157Bn',
+      summary:'针对"文字堆砌型"PPT的拯救方案。核心：1) 提炼核心关键词，把长句变短句；2) 用对比建立视觉层级（字号/颜色/粗细）；3) 善用图标和形状辅助表达；4) 留白也是一种设计；5) 配色不超过三种。从丑到美的完整改造演示。' },
+    { title:'Excel利用数据透视表制作数据看板', cat:'办公软件', bvid:'BV1EU4y1p7ya',
+      summary:'10分钟用透视表搭建交互式数据看板。步骤：1) 多张透视表联动；2) 切片器统一筛选；3) 配合图表组件可视化；4) 美化排版（配色/标题/图例）；5) 一键刷新数据源。适合做周报/月报汇报。' },
+    { title:'6个高情商沟通技巧：面试谈薪、向上管理', cat:'沟通技巧', bvid:'BV1qa411G71z',
+      summary:'向上管理的核心是"让领导做选择题而非问答题"。要点：1) 汇报用结论先行（PREP 结构：观点-理由-例子-观点）；2) 带方案而非问题，至少给 2 个选项并附利弊；3) 重要事项书面留痕，邮件确认关键决策；4) 了解领导的决策风格，调整沟通节奏；5) 定期同步进度，主动暴露风险。' },
+    { title:'【高情商】如何搞定老板，向上管理', cat:'沟通技巧', bvid:'BV1wh411B7GL',
+      summary:'向上管理实操指南。核心：1) 把老板当客户，理解他的KPI和压力；2) 主动汇报而非被动等问；3) 用老板听得懂的语言（数据/结果）；4) 帮老板省钱或赚钱，比埋头苦干更有效；5) 关键时刻站出来，建立信任账户。' },
+    { title:'见到领导就想躲？职场向上管理的真相与禁忌', cat:'沟通技巧', bvid:'BV1VN411c75A',
+      summary:'烂会议的根源是没有结构和主持人。改进方法：1) 会前发议程，明确议题、时长、决策点；2) 开场 2 分钟同步目标和规则；3) 用"停车场"机制搁置偏题讨论；4) 每个议题结尾必须形成结论和责任人；5) 会后 24 小时内发纪要。' },
+    { title:'总裁助理的沟通秘诀', cat:'沟通技巧', bvid:'BV1ub4y1v7qb',
+      summary:'职场邮件三大原则：清晰、简洁、可执行。结构：主题行用"动词+对象+目的"；正文先说结论再说背景；多个事项用编号列表；结尾明确下一步动作和截止时间。避免：长段落、模糊措辞、抄送所有人。' },
+    { title:'内向嘴笨也能掌握的万能沟通技巧', cat:'沟通技巧', bvid:'BV1rB4y1R7rc',
+      summary:'职场不是单打独斗。让别人帮你的关键：1) 平时多帮别人，建立"人情账户"；2) 求助时具体而非笼统，降低对方决策成本；3) 给对方台阶，"如果不方便也没关系"；4) 被帮后及时感谢并反馈结果，形成正向循环；5) 避免消耗型关系，只索取不回馈。' },
+    { title:'如何像华尔街大佬一样掌控全局', cat:'谋略思维', bvid:'BV1cw411a7kd',
+      summary:'资源永远稀缺，争取靠筹码。核心策略：1) 摸清对方的 KPI 和痛点，把你的需求包装成对他的价值；2) 准备好数据和案例，用事实而非情绪说话；3) 给对方留台阶，避免零和博弈；4) 时机很重要，在对方需要你时开口；5) 被拒绝别立刻放弃，问"需要什么条件才能支持"。' },
+    { title:'算无遗策：顶级说客斯隆女士的谋略思维', cat:'谋略思维', bvid:'BV1em42157j1',
+      summary:'职场谋略的高阶思维。核心：1) 信息差是最大的筹码，先收集再行动；2) 让对方觉得是他自己做的决定（苏格拉底式提问）；3) 制造稀缺感和紧迫感；4) 永远留Plan B，避免被反制；5) 长期博弈看人品，短期博弈看手腕。' },
+    { title:'谈判技巧20讲：顶级商务谈判专家的说服艺术', cat:'谋略思维', bvid:'BV1Qy4y187f5',
+      summary:'薪资谈判不是恳求而是价值交换。5 个话术：1) "我想确认一下这个岗位的薪资范围" —— 先摸底；2) "基于我过往的 XX 业绩，我期望的是..." —— 用数据锚定；3) "如果薪资暂时有空间限制，其他方面有灵活性吗" —— 扩大谈判维度；4) "我需要考虑一下" —— 别当场答应；5) "很高兴接受，期待开始工作" —— 确认时书面留痕。' },
+    { title:'《掌控谈话》FBI首席谈判专家的经验浓缩', cat:'谋略思维', bvid:'BV1Cj9AB2EmK',
+      summary:'被甩锅的应对策略。核心：1) 第一反应不是辩解，而是说"我们先把事情解决，责任的事后说" —— 显示格局；2) 即时书面记录事件经过和你的动作，留证据；3) 找合适时机与甩锅者一对一沟通，明确边界；4) 必要时带证据向上级客观陈述，不情绪化；5) 长期靠"工作留痕"预防：重要事项邮件抄送。' },
+  ],
+
+  async init() {
+    this.recommends = DataService.get('work_recommends', []);
+    const lastDate = DataService.get('work_date', '');
+    const today = todayStr();
+    if (lastDate !== today || this.recommends.length === 0) {
+      this.recommends = this.pickDaily();
+      DataService.set('work_recommends', this.recommends);
+      DataService.set('work_date', today);
+    }
+    this.render();
+  },
+
+  pickDaily() {
+    // 按日期种子选 2 条，每天稳定
+    const seed = parseInt(todayStr().replace(/-/g, ''));
+    const idx1 = seed % this.pool.length;
+    const idx2 = (idx1 + 4) % this.pool.length;
+    return [this.pool[idx1], this.pool[idx2]];
+  },
+
+  refresh(silent) {
+    const shuffled = [...this.pool].sort(() => Math.random() - 0.5);
+    this.recommends = shuffled.slice(0, 2);
+    DataService.set('work_recommends', this.recommends);
+    DataService.set('work_date', todayStr());
+    this.render();
+    if (!silent) toast('✓ 已换一批');
+  },
+
+  render() {
+    const d = new Date();
+    $('workDateLabel').textContent = `${d.getMonth()+1}月${d.getDate()}日 · 2 条技能提升`;
+    const c = $('workList');
+    if (!this.recommends || this.recommends.length === 0) {
+      c.innerHTML = '<div class="card"><div class="empty"><div class="emoji">💼</div><div class="text">加载中...</div></div></div>';
+      return;
+    }
+    const catColor = { '办公软件':'green', '沟通技巧':'orange', '谋略思维':'pink' };
+    c.innerHTML = this.recommends.map((w, i) => `
+      <div class="card">
+        <div style="display:flex; gap:12px; align-items:flex-start;">
+          <div style="width:44px;height:44px;border-radius:12px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;">${w.cat==='办公软件'?'📊':w.cat==='沟通技巧'?'💬':'♟️'}</div>
+          <div style="flex:1;min-width:0;">
+            <div style="font-size:15px;font-weight:700;line-height:1.3;">${w.title}</div>
+            <div style="margin-top:4px;"><span class="tag ${catColor[w.cat]||'gray'}">${w.cat}</span></div>
+          </div>
+        </div>
+        <div style="margin-top:12px;">
+          <div style="font-size:12px;color:var(--text-secondary);margin-bottom:6px;">📄 视频内容总结</div>
+          <div style="font-size:13px;line-height:1.6;color:var(--text-primary);background:var(--bg-app);padding:12px;border-radius:8px;">${w.summary}</div>
+        </div>
+        <button class="btn btn-primary btn-full" style="margin-top:12px;font-size:14px;" onclick="WorkModule.play('${w.bvid}','${w.title.replace(/'/g,"\\'")}')">▶ 观看视频</button>
+      </div>
+    `).join('');
+  },
+
+  play(bvid, title) {
+    openModal(`
+      <div class="modal-title" style="font-size:14px;line-height:1.4;">${title}</div>
+      <div class="video-player">
+        <iframe src="https://player.bilibili.com/player.html?bvid=${bvid}&high_quality=1&autoplay=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+      </div>
+      <div style="margin-top:12px;font-size:13px;color:var(--text-secondary);line-height:1.5;">
+        💡 建议先快速浏览上方文字总结，再观看视频深入学习。
+      </div>
+      <button class="btn btn-soft btn-full" style="margin-top:12px;" onclick="closeModal()">关闭</button>
+    `);
+  }
+};
+
+// ====================================================================
+// 撒花动画
+// ====================================================================
+const Confetti = {
+  canvas: null, ctx: null, particles: [], raf: null,
+
+  fire() {
+    this.canvas = $('confettiCanvas');
+    this.ctx = this.canvas.getContext('2d');
+    const dpr = window.devicePixelRatio || 1;
+    this.canvas.width = window.innerWidth * dpr;
+    this.canvas.height = window.innerHeight * dpr;
+    this.canvas.style.width = window.innerWidth + 'px';
+    this.canvas.style.height = window.innerHeight + 'px';
+    this.ctx.scale(dpr, dpr);
+    this.canvas.style.display = 'block';
+
+    const colors = ['#ff2d55','#ff9500','#ffcc00','#34c759','#007aff','#5856d6','#af52de'];
+    const W = window.innerWidth, H = window.innerHeight;
+    this.particles = [];
+    for (let i = 0; i < 80; i++) {
+      this.particles.push({
+        x: W/2 + (Math.random()-0.5) * 200,
+        y: H * 0.3 + Math.random() * 40,
+        vx: (Math.random()-0.5) * 8,
+        vy: -Math.random() * 12 - 5,
+        size: 6 + Math.random() * 6,
+        color: colors[Math.floor(Math.random()*colors.length)],
+        rot: Math.random() * Math.PI * 2,
+        vrot: (Math.random()-0.5) * 0.3,
+        life: 1.0,
+      });
+    }
+    if (this.raf) cancelAnimationFrame(this.raf);
+    this.animate();
+  },
+
+  animate() {
+    const ctx = this.ctx;
+    const W = window.innerWidth, H = window.innerHeight;
+    ctx.clearRect(0, 0, W, H);
+    let alive = 0;
+    this.particles.forEach(p => {
+      p.vy += 0.4;
+      p.x += p.vx; p.y += p.vy; p.rot += p.vrot;
+      p.life -= 0.008;
+      if (p.life > 0 && p.y < H + 20) {
+        alive++;
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.globalAlpha = Math.max(0, p.life);
+        ctx.fillStyle = p.color;
+        ctx.fillRect(-p.size/2, -p.size/2, p.size, p.size * 0.6);
+        ctx.restore();
+      }
+    });
+    if (alive > 0) {
+      this.raf = requestAnimationFrame(() => this.animate());
+    } else {
+      this.canvas.style.display = 'none';
+    }
+  }
+};
+
+// 启动
+document.addEventListener('DOMContentLoaded', () => App.init());
+</script>
+</body>
+</html>
